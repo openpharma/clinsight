@@ -11,14 +11,16 @@
 #' 
 mod_navigate_forms_ui <- function(id){
   ns <- NS(id)
-  div(
-    class = "nav-forms-custom",
-    shiny::actionLink(ns("form_previous"), label = NULL, icon = icon("angle-left")),
-    htmlOutput(ns("form_name")),
-    shiny::actionLink(ns("form_next"), label = NULL, icon = icon("angle-right"))
+  tagList(
+    div(
+      class = "nav-forms-custom",
+      actionLink(ns("form_previous"), label = NULL, icon = icon("angle-left")),
+      htmlOutput(ns("form_name")),
+      actionLink(ns("form_next"), label = NULL, icon = icon("angle-right"))
+    )
   )
 }
-    
+
 #' Navigate forms - Shiny module Server
 #' 
 #' Shiny server module to navigate between forms. Navigation is done with a 
