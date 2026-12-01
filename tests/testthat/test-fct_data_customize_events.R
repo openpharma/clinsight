@@ -448,7 +448,8 @@ describe("add_events_to_data() works", {
   it("returns early if event_name and event_label already exist in the data, 
      irrespective of the events dataframe", {
     df <- data.frame(event_name = "Screening", event_label = "SCR")
-    add_events_to_data(df, data.frame())
+    output <- add_events_to_data(df, data.frame())
+    expect_equal(df, output)
   })
   it("adds event_name_edc to the name in brackets if it exists and differs from the cusomized name", {
     df <- dplyr::tribble(

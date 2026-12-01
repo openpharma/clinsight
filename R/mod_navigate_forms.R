@@ -12,18 +12,15 @@
 mod_navigate_forms_ui <- function(id){
   ns <- NS(id)
   tagList(
-    bslib::layout_columns(
-      col_widths = c(1,10,1), 
-      shiny::actionLink(ns("form_previous"), label = NULL, icon = icon("angle-left")),
+    div(
+      class = "nav-forms-custom",
+      actionLink(ns("form_previous"), label = NULL, icon = icon("angle-left")),
       htmlOutput(ns("form_name")),
-      shiny::actionLink(ns("form_next"), label = NULL, icon = icon("angle-right")),
-      fillable = TRUE,
-      gap = "0%",
-      height = "10px"
+      actionLink(ns("form_next"), label = NULL, icon = icon("angle-right"))
     )
   )
 }
-    
+
 #' Navigate forms - Shiny module Server
 #' 
 #' Shiny server module to navigate between forms. Navigation is done with a 
@@ -85,8 +82,10 @@ mod_navigate_forms_server <- function(
     output[["form_name"]] <- renderText({
       req(navinfo$active_form)
       form <- navinfo$active_form
-      if(navinfo$active_form %in% forms_to_review()) form <- tags$b(navinfo$active_form)
-      paste0("<center>", form, "</center>")
+      if(navinfo$active_form %in% forms_to_review()) {
+        form <- as.character(tags$b(navinfo$active_form))
+      }
+      form
     })
   })
 }

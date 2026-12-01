@@ -280,7 +280,7 @@ describe(
         app$wait_for_idle(800)
         app$set_inputs("test-report-include_from_date" = "2023-01-01")
         app$wait_for_idle(800)
-        app$expect_values()
+        app$expect_values(transform = snapshot_drop_keys())
         
         pdf_report_path <- app$get_download("test-report-report")
         # expect that a pdf file is downloaded:

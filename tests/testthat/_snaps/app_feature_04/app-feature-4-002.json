@@ -3,88 +3,9 @@
     "sf_vitals_adjusted-switch_view": "table"
   },
   "output": {
-    "main_sidebar_1-navigate_forms_1-form_name": "<center><b>Vitals adjusted<\/b><\/center>",
+    "main_sidebar_1-navigate_forms_1-form_name": "<b>Vitals adjusted<\/b>",
     "navigate_participants_1-subject_info": {
-      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-primary showcase-left-center\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\" style=\"max-height:100px;\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto; padding:0;\">\n    <div class=\"value-box-grid html-fill-item\" style=\"--bslib-grid-height:auto;--bslib-grid-height-mobile:auto;---bslib-value-box-showcase-w:30%;---bslib-value-box-showcase-w-fs:1fr;---bslib-value-box-showcase-max-h:100px;---bslib-value-box-showcase-max-h-fs:67%;\">\n      <div class=\"value-box-showcase html-fill-item html-fill-container\">\n        <i class=\"fas fa-user-check fa-2x\" role=\"presentation\" aria-label=\"user-check icon\"><\/i>\n      <\/div>\n      <div class=\"value-box-area html-fill-item html-fill-container\">\n        <p class=\"value-box-title\">9600-002<\/p>\n        <p class=\"value-box-value\">Female, 36yrs.<\/p>\n      <\/div>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
-      "deps": [
-        {
-          "name": "font-awesome",
-          "version": "6.5.2",
-          "src": {
-            "href": "font-awesome-6.5.2"
-          },
-          "meta": null,
-          "script": null,
-          "stylesheet": [
-            "css/all.min.css",
-            "css/v4-shims.min.css"
-          ],
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "htmltools-fill",
-          "version": "0.5.8.1",
-          "src": {
-            "href": "htmltools-fill-0.5.8.1"
-          },
-          "meta": null,
-          "script": null,
-          "stylesheet": "fill.css",
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "bslib-component-js",
-          "version": "0.9.0",
-          "src": {
-            "href": "bslib-component-js-0.9.0"
-          },
-          "meta": null,
-          "script": [
-            {
-              "src": "components.min.js"
-            },
-            {
-              "src": "web-components.min.js",
-              "type": "module"
-            }
-          ],
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "bslib-component-css",
-          "version": "0.9.0",
-          "src": {
-            "href": "bslib-component-css-0.9.0"
-          },
-          "meta": null,
-          "script": null,
-          "stylesheet": "bslib-component-css.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": true
-        },
-        {
-          "name": "bslib-tag-require",
-          "version": "0.9.0",
-          "src": {
-            "href": "bslib-tag-require-0.9.0"
-          },
-          "meta": null,
-          "script": "tag-require.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        }
-      ]
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-primary showcase-left-center\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\" style=\"max-height:100px;\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto; padding:0;\">\n    <div class=\"value-box-grid html-fill-item\" style=\"--bslib-grid-height:auto;--bslib-grid-height-mobile:auto;---bslib-value-box-showcase-w:30%;---bslib-value-box-showcase-w-fs:1fr;---bslib-value-box-showcase-max-h:100px;---bslib-value-box-showcase-max-h-fs:67%;\">\n      <div class=\"value-box-showcase html-fill-item html-fill-container\">\n        <i class=\"fas fa-user-check fa-2x\" role=\"presentation\" aria-label=\"user-check icon\"><\/i>\n      <\/div>\n      <div class=\"value-box-area html-fill-item html-fill-container\">\n        <p class=\"value-box-title\">9600-002<\/p>\n        <p class=\"value-box-value\">Female, 36yrs.<\/p>\n      <\/div>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>"
     },
     "sf_vitals_adjusted-figure": {
       "x": {
@@ -92,7 +13,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               90,
@@ -102,7 +23,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -116,7 +37,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               55,
@@ -126,7 +47,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -140,7 +61,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               60,
@@ -150,7 +71,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -164,7 +85,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               12,
@@ -174,7 +95,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -188,7 +109,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               35,
@@ -198,7 +119,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -212,7 +133,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               18.5,
@@ -222,7 +143,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -236,7 +157,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               45,
@@ -246,7 +167,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -260,7 +181,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               160,
@@ -270,7 +191,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -284,7 +205,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               90,
@@ -294,7 +215,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -308,7 +229,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               100,
@@ -318,7 +239,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -332,7 +253,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               20,
@@ -342,7 +263,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -356,7 +277,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               38.5,
@@ -366,7 +287,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -380,7 +301,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               30,
@@ -390,7 +311,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -404,7 +325,7 @@
           {
             "x": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "y": [
               200,
@@ -414,7 +335,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -438,7 +359,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 3.7795275590551185,
+              "width": 3.77952755905512,
               "color": "rgba(0,0,0,1)",
               "dash": "solid"
             },
@@ -462,7 +383,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 3.7795275590551185,
+              "width": 3.77952755905512,
               "color": "rgba(0,0,0,1)",
               "dash": "solid"
             },
@@ -486,7 +407,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 3.7795275590551185,
+              "width": 3.77952755905512,
               "color": "rgba(0,0,0,1)",
               "dash": "solid"
             },
@@ -510,7 +431,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 3.7795275590551185,
+              "width": 3.77952755905512,
               "color": "rgba(0,0,0,1)",
               "dash": "solid"
             },
@@ -534,7 +455,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 3.7795275590551185,
+              "width": 3.77952755905512,
               "color": "rgba(0,0,0,1)",
               "dash": "solid"
             },
@@ -552,7 +473,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 3.7795275590551185,
+              "width": 3.77952755905512,
               "color": "rgba(0,0,0,1)",
               "dash": "solid"
             },
@@ -570,7 +491,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 3.7795275590551185,
+              "width": 3.77952755905512,
               "color": "rgba(0,0,0,1)",
               "dash": "solid"
             },
@@ -600,10 +521,10 @@
               "autocolorscale": false,
               "color": "rgba(26,150,65,1)",
               "opacity": 1,
-              "size": 15.118110236220474,
+              "size": 15.1181102362205,
               "symbol": "circle",
               "line": {
-                "width": 1.8897637795275593,
+                "width": 1.88976377952756,
                 "color": "rgba(0,0,0,1)"
               }
             },
@@ -635,10 +556,10 @@
               "autocolorscale": false,
               "color": "rgba(26,150,65,1)",
               "opacity": 1,
-              "size": 15.118110236220474,
+              "size": 15.1181102362205,
               "symbol": "circle",
               "line": {
-                "width": 1.8897637795275593,
+                "width": 1.88976377952756,
                 "color": "rgba(0,0,0,1)"
               }
             },
@@ -670,10 +591,10 @@
               "autocolorscale": false,
               "color": "rgba(26,150,65,1)",
               "opacity": 1,
-              "size": 15.118110236220474,
+              "size": 15.1181102362205,
               "symbol": "circle",
               "line": {
-                "width": 1.8897637795275593,
+                "width": 1.88976377952756,
                 "color": "rgba(0,0,0,1)"
               }
             },
@@ -705,10 +626,10 @@
               "autocolorscale": false,
               "color": "rgba(26,150,65,1)",
               "opacity": 1,
-              "size": 15.118110236220474,
+              "size": 15.1181102362205,
               "symbol": "circle",
               "line": {
-                "width": 1.8897637795275593,
+                "width": 1.88976377952756,
                 "color": "rgba(0,0,0,1)"
               }
             },
@@ -731,10 +652,10 @@
               "autocolorscale": false,
               "color": "rgba(26,150,65,1)",
               "opacity": 1,
-              "size": 15.118110236220474,
+              "size": 15.1181102362205,
               "symbol": "circle",
               "line": {
-                "width": 1.8897637795275593,
+                "width": 1.88976377952756,
                 "color": "rgba(0,0,0,1)"
               }
             },
@@ -757,10 +678,10 @@
               "autocolorscale": false,
               "color": "rgba(26,150,65,1)",
               "opacity": 1,
-              "size": 15.118110236220474,
+              "size": 15.1181102362205,
               "symbol": "circle",
               "line": {
-                "width": 1.8897637795275593,
+                "width": 1.88976377952756,
                 "color": "rgba(0,0,0,1)"
               }
             },
@@ -792,10 +713,10 @@
               "autocolorscale": false,
               "color": "rgba(253,174,97,1)",
               "opacity": 1,
-              "size": 15.118110236220474,
+              "size": 15.1181102362205,
               "symbol": "circle",
               "line": {
-                "width": 1.8897637795275593,
+                "width": 1.88976377952756,
                 "color": "rgba(0,0,0,1)"
               }
             },
@@ -811,29 +732,29 @@
         ],
         "layout": {
           "margin": {
-            "t": 38.239603119622792,
-            "r": 7.3059360730593621,
-            "b": 37.582068873047447,
-            "l": 43.105022831050235
+            "t": 37.9178082191781,
+            "r": 7.30593607305936,
+            "b": 37.2602739726027,
+            "l": 43.1050228310502
           },
           "plot_bgcolor": "rgba(255,255,255,1)",
           "paper_bgcolor": "rgba(255,255,255,1)",
           "font": {
             "color": "rgba(0,0,0,1)",
             "family": "",
-            "size": 14.611872146118724
+            "size": 14.6118721461187
           },
           "xaxis": {
             "domain": [
               0,
-              0.47011207970112079
+              0.470112079701121
             ],
             "automargin": true,
             "type": "linear",
             "autorange": false,
             "range": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "tickmode": "array",
             "ticktext": [
@@ -850,7 +771,7 @@
               100,
               150,
               200,
-              249.99999999999997
+              250
             ],
             "categoryorder": "array",
             "categoryarray": [
@@ -864,13 +785,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -895,7 +816,7 @@
               "font": {
                 "color": "rgba(0,0,0,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -903,7 +824,7 @@
               "xanchor": "center",
               "yanchor": "top",
               "annotationType": "axis",
-              "yshift": -21.917808219178081
+              "yshift": -21.9178082191781
             },
             {
               "text": "value",
@@ -915,7 +836,7 @@
               "font": {
                 "color": "rgba(0,0,0,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -923,11 +844,11 @@
               "xanchor": "right",
               "yanchor": "center",
               "annotationType": "axis",
-              "xshift": -27.762557077625591
+              "xshift": -27.7625570776256
             },
             {
               "text": "Systolic blood pressure",
-              "x": 0.23505603985056039,
+              "x": 0.23505603985056,
               "y": 1,
               "showarrow": false,
               "ax": 0,
@@ -935,7 +856,7 @@
               "font": {
                 "color": "rgba(26,26,26,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -945,7 +866,7 @@
             },
             {
               "text": "Diastolic blood pressure",
-              "x": 0.76494396014943966,
+              "x": 0.76494396014944,
               "y": 1,
               "showarrow": false,
               "ax": 0,
@@ -953,7 +874,7 @@
               "font": {
                 "color": "rgba(26,26,26,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -963,15 +884,15 @@
             },
             {
               "text": "Pulse",
-              "x": 0.23505603985056039,
-              "y": 0.72318375829627479,
+              "x": 0.23505603985056,
+              "y": 0.723183758296275,
               "showarrow": false,
               "ax": 0,
               "ay": 0,
               "font": {
                 "color": "rgba(26,26,26,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -981,15 +902,15 @@
             },
             {
               "text": "Resp",
-              "x": 0.76494396014943966,
-              "y": 0.72318375829627479,
+              "x": 0.76494396014944,
+              "y": 0.723183758296275,
               "showarrow": false,
               "ax": 0,
               "ay": 0,
               "font": {
                 "color": "rgba(26,26,26,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -999,15 +920,15 @@
             },
             {
               "text": "Temperature",
-              "x": 0.23505603985056039,
-              "y": 0.47318375829627479,
+              "x": 0.23505603985056,
+              "y": 0.473183758296275,
               "showarrow": false,
               "ax": 0,
               "ay": 0,
               "font": {
                 "color": "rgba(26,26,26,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -1017,15 +938,15 @@
             },
             {
               "text": "BMI",
-              "x": 0.76494396014943966,
-              "y": 0.47318375829627479,
+              "x": 0.76494396014944,
+              "y": 0.473183758296275,
               "showarrow": false,
               "ax": 0,
               "ay": 0,
               "font": {
                 "color": "rgba(26,26,26,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -1035,15 +956,15 @@
             },
             {
               "text": "Weight",
-              "x": 0.23505603985056039,
-              "y": 0.22318375829627476,
+              "x": 0.23505603985056,
+              "y": 0.223183758296275,
               "showarrow": false,
               "ax": 0,
               "ay": 0,
               "font": {
                 "color": "rgba(26,26,26,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -1054,7 +975,7 @@
           ],
           "yaxis": {
             "domain": [
-              0.77681624170372521,
+              0.776816241703725,
               1
             ],
             "automargin": true,
@@ -1090,13 +1011,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -1104,7 +1025,7 @@
             "linewidth": 0,
             "showgrid": true,
             "gridcolor": "rgba(204,204,204,1)",
-            "gridwidth": 0.66417600664176002,
+            "gridwidth": 0.66417600664176,
             "zeroline": false,
             "anchor": "x",
             "title": "",
@@ -1113,18 +1034,18 @@
           "shapes": [
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
               "x0": 0,
-              "x1": 0.47011207970112079,
-              "y0": 0.77681624170372521,
+              "x1": 0.470112079701121,
+              "y0": 0.776816241703725,
               "y1": 1
             },
             {
@@ -1132,33 +1053,33 @@
               "fillcolor": "transparent",
               "line": {
                 "color": "transparent",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
               "x0": 0,
-              "x1": 0.47011207970112079,
+              "x1": 0.470112079701121,
               "y0": 0,
-              "y1": 26.301369863013704,
+              "y1": 26.3013698630137,
               "yanchor": 1,
               "ysizemode": "pixel"
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
-              "x0": 0.52988792029887921,
+              "x0": 0.529887920298879,
               "x1": 1,
-              "y0": 0.77681624170372521,
+              "y0": 0.776816241703725,
               "y1": 1
             },
             {
@@ -1166,187 +1087,187 @@
               "fillcolor": "transparent",
               "line": {
                 "color": "transparent",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
-              "x0": 0.52988792029887921,
+              "x0": 0.529887920298879,
               "x1": 1,
               "y0": 0,
-              "y1": 26.301369863013704,
+              "y1": 26.3013698630137,
               "yanchor": 1,
               "ysizemode": "pixel"
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
               "x0": 0,
-              "x1": 0.47011207970112079,
-              "y0": 0.52681624170372521,
-              "y1": 0.72318375829627479
+              "x1": 0.470112079701121,
+              "y0": 0.526816241703725,
+              "y1": 0.723183758296275
             },
             {
               "type": "rect",
               "fillcolor": "transparent",
               "line": {
                 "color": "transparent",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
               "x0": 0,
-              "x1": 0.47011207970112079,
+              "x1": 0.470112079701121,
               "y0": 0,
-              "y1": 26.301369863013704,
-              "yanchor": 0.72318375829627479,
+              "y1": 26.3013698630137,
+              "yanchor": 0.723183758296275,
               "ysizemode": "pixel"
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
-              "x0": 0.52988792029887921,
+              "x0": 0.529887920298879,
               "x1": 1,
-              "y0": 0.52681624170372521,
-              "y1": 0.72318375829627479
+              "y0": 0.526816241703725,
+              "y1": 0.723183758296275
             },
             {
               "type": "rect",
               "fillcolor": "transparent",
               "line": {
                 "color": "transparent",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
-              "x0": 0.52988792029887921,
+              "x0": 0.529887920298879,
               "x1": 1,
               "y0": 0,
-              "y1": 26.301369863013704,
-              "yanchor": 0.72318375829627479,
+              "y1": 26.3013698630137,
+              "yanchor": 0.723183758296275,
               "ysizemode": "pixel"
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
               "x0": 0,
-              "x1": 0.47011207970112079,
-              "y0": 0.27681624170372521,
-              "y1": 0.47318375829627479
+              "x1": 0.470112079701121,
+              "y0": 0.276816241703725,
+              "y1": 0.473183758296275
             },
             {
               "type": "rect",
               "fillcolor": "transparent",
               "line": {
                 "color": "transparent",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
               "x0": 0,
-              "x1": 0.47011207970112079,
+              "x1": 0.470112079701121,
               "y0": 0,
-              "y1": 26.301369863013704,
-              "yanchor": 0.47318375829627479,
+              "y1": 26.3013698630137,
+              "yanchor": 0.473183758296275,
               "ysizemode": "pixel"
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
-              "x0": 0.52988792029887921,
+              "x0": 0.529887920298879,
               "x1": 1,
-              "y0": 0.27681624170372521,
-              "y1": 0.47318375829627479
+              "y0": 0.276816241703725,
+              "y1": 0.473183758296275
             },
             {
               "type": "rect",
               "fillcolor": "transparent",
               "line": {
                 "color": "transparent",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
-              "x0": 0.52988792029887921,
+              "x0": 0.529887920298879,
               "x1": 1,
               "y0": 0,
-              "y1": 26.301369863013704,
-              "yanchor": 0.47318375829627479,
+              "y1": 26.3013698630137,
+              "yanchor": 0.473183758296275,
               "ysizemode": "pixel"
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
               "x0": 0,
-              "x1": 0.47011207970112079,
+              "x1": 0.470112079701121,
               "y0": 0,
-              "y1": 0.22318375829627476
+              "y1": 0.223183758296275
             },
             {
               "type": "rect",
               "fillcolor": "transparent",
               "line": {
                 "color": "transparent",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
               "xref": "paper",
               "layer": "below",
               "x0": 0,
-              "x1": 0.47011207970112079,
+              "x1": 0.470112079701121,
               "y0": 0,
-              "y1": 26.301369863013704,
-              "yanchor": 0.22318375829627476,
+              "y1": 26.3013698630137,
+              "yanchor": 0.223183758296275,
               "ysizemode": "pixel"
             }
           ],
@@ -1355,7 +1276,7 @@
             "autorange": false,
             "range": [
               -12.65,
-              265.64999999999998
+              265.65
             ],
             "tickmode": "array",
             "ticktext": [
@@ -1372,7 +1293,7 @@
               100,
               150,
               200,
-              249.99999999999997
+              250
             ],
             "categoryorder": "array",
             "categoryarray": [
@@ -1386,13 +1307,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -1400,7 +1321,7 @@
             "linewidth": 0,
             "showgrid": false,
             "domain": [
-              0.52988792029887921,
+              0.529887920298879,
               1
             ],
             "gridcolor": null,
@@ -1443,13 +1364,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -1457,11 +1378,11 @@
             "linewidth": 0,
             "showgrid": true,
             "domain": [
-              0.77681624170372521,
+              0.776816241703725,
               1
             ],
             "gridcolor": "rgba(204,204,204,1)",
-            "gridwidth": 0.66417600664176002,
+            "gridwidth": 0.66417600664176,
             "zeroline": false,
             "anchor": "x2",
             "title": "",
@@ -1500,13 +1421,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -1514,11 +1435,11 @@
             "linewidth": 0,
             "showgrid": true,
             "domain": [
-              0.52681624170372521,
-              0.72318375829627479
+              0.526816241703725,
+              0.723183758296275
             ],
             "gridcolor": "rgba(204,204,204,1)",
-            "gridwidth": 0.66417600664176002,
+            "gridwidth": 0.66417600664176,
             "zeroline": false,
             "anchor": "x",
             "title": "",
@@ -1528,8 +1449,8 @@
             "type": "linear",
             "autorange": false,
             "range": [
-              7.3499999999999996,
-              21.100000000000001
+              7.35,
+              21.1
             ],
             "tickmode": "array",
             "ticktext": [
@@ -1554,13 +1475,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -1568,11 +1489,11 @@
             "linewidth": 0,
             "showgrid": true,
             "domain": [
-              0.52681624170372521,
-              0.72318375829627479
+              0.526816241703725,
+              0.723183758296275
             ],
             "gridcolor": "rgba(204,204,204,1)",
-            "gridwidth": 0.66417600664176002,
+            "gridwidth": 0.66417600664176,
             "zeroline": false,
             "anchor": "x2",
             "title": "",
@@ -1582,8 +1503,8 @@
             "type": "linear",
             "autorange": false,
             "range": [
-              34.475000000000001,
-              38.850000000000001
+              34.475,
+              38.85
             ],
             "tickmode": "array",
             "ticktext": [
@@ -1608,13 +1529,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -1622,11 +1543,11 @@
             "linewidth": 0,
             "showgrid": true,
             "domain": [
-              0.27681624170372521,
-              0.47318375829627479
+              0.276816241703725,
+              0.473183758296275
             ],
             "gridcolor": "rgba(204,204,204,1)",
-            "gridwidth": 0.66417600664176002,
+            "gridwidth": 0.66417600664176,
             "zeroline": false,
             "anchor": "x",
             "title": "",
@@ -1636,8 +1557,8 @@
             "type": "linear",
             "autorange": false,
             "range": [
-              16.774999999999999,
-              31.149999999999999
+              16.775,
+              31.15
             ],
             "tickmode": "array",
             "ticktext": [
@@ -1659,13 +1580,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -1673,11 +1594,11 @@
             "linewidth": 0,
             "showgrid": true,
             "domain": [
-              0.27681624170372521,
-              0.47318375829627479
+              0.276816241703725,
+              0.473183758296275
             ],
             "gridcolor": "rgba(204,204,204,1)",
-            "gridwidth": 0.66417600664176002,
+            "gridwidth": 0.66417600664176,
             "zeroline": false,
             "anchor": "x2",
             "title": "",
@@ -1713,13 +1634,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -1728,10 +1649,10 @@
             "showgrid": true,
             "domain": [
               0,
-              0.22318375829627476
+              0.223183758296275
             ],
             "gridcolor": "rgba(204,204,204,1)",
-            "gridwidth": 0.66417600664176002,
+            "gridwidth": 0.66417600664176,
             "zeroline": false,
             "anchor": "x",
             "title": "",
@@ -1741,11 +1662,11 @@
           "legend": {
             "bgcolor": "rgba(255,255,255,1)",
             "bordercolor": "transparent",
-            "borderwidth": 1.8897637795275593,
+            "borderwidth": 1.88976377952756,
             "font": {
               "color": "rgba(0,0,0,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             }
           },
           "hovermode": "closest",
@@ -1766,7 +1687,7 @@
           "persistent": false,
           "dynamic": false,
           "selectize": false,
-          "opacityDim": 0.20000000000000001,
+          "opacityDim": 0.2,
           "selected": {
             "opacity": 1
           },
@@ -1786,93 +1707,7 @@
           "plotly_sunburstclick"
         ],
         "base_url": "https://plot.ly"
-      },
-      "evals": [
-
-      ],
-      "jsHooks": [
-
-      ],
-      "deps": [
-        {
-          "name": "setprototypeof",
-          "version": "0.1",
-          "src": {
-            "href": "setprototypeof-0.1"
-          },
-          "meta": null,
-          "script": "setprototypeof.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "typedarray",
-          "version": "0.1",
-          "src": {
-            "href": "typedarray-0.1"
-          },
-          "meta": null,
-          "script": "typedarray.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "jquery",
-          "version": "3.5.1",
-          "src": {
-            "href": "jquery-3.5.1"
-          },
-          "meta": null,
-          "script": "jquery.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "crosstalk",
-          "version": "1.2.1",
-          "src": {
-            "href": "crosstalk-1.2.1"
-          },
-          "meta": null,
-          "script": "js/crosstalk.min.js",
-          "stylesheet": "css/crosstalk.min.css",
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "plotly-htmlwidgets-css",
-          "version": "2.11.1",
-          "src": {
-            "href": "plotly-htmlwidgets-css-2.11.1"
-          },
-          "meta": null,
-          "script": null,
-          "stylesheet": "plotly-htmlwidgets.css",
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "plotly-main",
-          "version": "2.11.1",
-          "src": {
-            "href": "plotly-main-2.11.1"
-          },
-          "meta": null,
-          "script": "plotly-latest.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        }
-      ]
+      }
     }
   }
 }

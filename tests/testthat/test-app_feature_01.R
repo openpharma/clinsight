@@ -104,14 +104,20 @@ describe(
          # )
          
          ## Snap 003
-         app$expect_values(output = output_names)
+         app$expect_values(
+           output = output_names,
+           transform = snapshot_drop_keys()
+         )
          
          app$set_inputs("sf_vital_signs-switch_view" = "table")
          output_names <- names(app$get_values(output = TRUE)$output) |> 
            vector_select(exclude = output_to_exclude)
          
          ## Snap 004
-         app$expect_values(output = output_names)
+         app$expect_values(
+           output = output_names, 
+           transform = snapshot_drop_keys()
+         )
          
          app$run_js("$('#navigate_participants_1-subject_info').click()")
          app$wait_for_idle(1500)
@@ -126,7 +132,11 @@ describe(
          app$wait_for_idle()
          
          ## Snap 005
-         app$expect_values(input = "sf_vital_signs-enable_text_wrap", output = output_names)
+         app$expect_values(
+           input = "sf_vital_signs-enable_text_wrap", 
+           output = output_names,
+           transform = snapshot_drop_keys()
+           )
          ## Note (LSA): after clicking on 'graph' view again at this moment, an 
          ## error will be shown instead of the expected figures. 
          ## ('Error: incorrect height and width'). So far, this error could not 

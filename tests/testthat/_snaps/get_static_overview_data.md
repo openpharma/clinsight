@@ -1,4 +1,4 @@
-# get_static_overview_data() works. : creates the expected output
+# get_static_overview_data() works.  / creates the expected output
 
     Code
       get_static_overview_data(data = appdata, available_data,

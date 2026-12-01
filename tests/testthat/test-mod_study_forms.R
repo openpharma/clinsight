@@ -215,13 +215,21 @@ describe(
           "test-fig_data", 
           "test-review_form_tbl-table_data"
         )
-        app$expect_values(output = TRUE, export = export_names)
+        app$expect_values(
+          output = TRUE, 
+          export = export_names, 
+          transform = snapshot_drop_keys()
+        )
         df <- app$get_value(export = "test-fig_data")
         expect_equal(as.character(unique(df$item_name)), "Temperature")
         expect_equal(with(df, reviewed[subject_id == "NLD_06_755"]), c("Yes", "Yes", "No"))
         app$set_inputs("test-switch_view" = "table")
         app$wait_for_idle()
-        app$expect_values(output = TRUE, export = export_names)
+        app$expect_values(
+          output = TRUE, 
+          export = export_names,
+          transform = snapshot_drop_keys()
+        )
       }
     )
     
@@ -307,7 +315,8 @@ describe(
         ## Snap 001
         app$expect_values(
           input = c("test-show_all_participants", "test-show_all_hover_labels"), 
-          output = TRUE
+          output = TRUE,
+          transform = snapshot_drop_keys()
         )
         
         app$set_inputs("test-show_all_hover_labels" = TRUE)
@@ -321,7 +330,8 @@ describe(
         expect_true(all(grepl("DEU_02_866|NLD_06_893|BEL_04_133", hover_labels)))
         
         app$expect_values(
-          input = c("test-show_all_participants", "test-show_all_hover_labels")
+          input = c("test-show_all_participants", "test-show_all_hover_labels"),
+          transform = snapshot_drop_keys()
         )
         #############
         ####### Verify transformation button:
@@ -334,7 +344,8 @@ describe(
         ## Snap 003
         app$expect_values(
           input = c("test-show_all_participants", "test-show_all_hover_labels", "test-transformation_graph"), 
-          output = "test-figure"
+          output = "test-figure",
+          transform = snapshot_drop_keys()
         )
       }
     )

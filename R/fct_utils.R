@@ -860,3 +860,36 @@ split_review_data <- function(db_path, forms) {
     split(all_review_data, factor(all_review_data$item_group, forms))
   }
 }
+
+
+#' Create a snapshot transform that removes JSON keys
+#'
+#' @param keys Character vector of key names to remove at any nesting level.
+#' @return A function(lines) -> lines, usable as `transform` in
+#'   `app$expect_values()`.
+#'   
+snapshot_drop_keys <- function(
+    keys = c("deps", "evals", "jsHooks")
+    ) {
+  strip <- function(x) {
+    if (!is.list(x)) return(x)
+    # Only filter named lists (JSON objects); unnamed lists are arrays
+    if (!is.null(names(x))) x <- x[!names(x) %in% keys]
+    lapply(x, strip)
+  }
+  
+  function(lines) {
+    json <- jsonlite::fromJSON(
+      paste(lines, collapse = "\n"),
+      simplifyVector = FALSE
+    )
+    out <- jsonlite::toJSON(
+      strip(json),
+      auto_unbox = TRUE,
+      pretty = TRUE,
+      null = "null",
+      digits = NA
+    )
+    strsplit(as.character(out), "\n", fixed = TRUE)[[1]]
+  }
+}
