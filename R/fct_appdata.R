@@ -357,8 +357,7 @@ get_appdata <-  function(
 #' 
 #' Helper function for [get_appdata()].
 #'
-#' @param data 
-#' @keywords internal
+#' @noRd
 add_text_label <- function(
     data, 
     label_name = "text_label",
