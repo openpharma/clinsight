@@ -192,15 +192,16 @@ apply_study_specific_fixes <- function(
 ){
   ## apply study-specific fixes:
   # fix significance in ECG before proceeding (stored in its own separate variable):
+  sig_map <- c(
+    "Normal"        = "within limits",
+    "Abnormal, NCS" = "NCS",
+    "Abnormal, CS"  = "CS"
+  ) 
+  
   ECG_significance <- data |> 
     dplyr::filter(item_name == "ECG interpretation") |> 
     dplyr::mutate(
-      significance = dplyr::case_match(
-        significance,
-        "Normal"        ~ "within limits",
-        "Abnormal, NCS" ~ "NCS",
-        "Abnormal, CS"  ~ "CS"
-      )
+      significance = unname(sig_map[match(significance, names(sig_map))])
     ) |> 
     dplyr::select(dplyr::all_of(c(form_id_vars, "form_repeat", "significance")))
   data <- data |> 
