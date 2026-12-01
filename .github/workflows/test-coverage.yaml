@@ -30,9 +30,9 @@ jobs:
       - uses: r-lib/actions/setup-tinytex@v2
       - run: tlmgr --version    
       
-      - name: add libcurl Linux dependency
+      - name: add Linux dependencies
         if: runner.os == 'Linux'
-        run: sudo apt-get install -y libcurl4-openssl-dev
+        run: sudo apt-get install -y libcurl4-openssl-dev libgit2-dev
 
       - uses: r-lib/actions/setup-renv@v2
         with:
