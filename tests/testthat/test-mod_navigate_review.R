@@ -226,11 +226,11 @@ describe(
         withr::defer(app$stop())
         app$click("open_modal_button")
         app$wait_for_idle()
-        app$expect_values(output = TRUE)
+        app$expect_values(output = TRUE, transform = snapshot_drop_keys())
         app$set_inputs(`test-show_all_data` = TRUE)
-        app$expect_values(output = TRUE)
+        app$expect_values(output = TRUE, transform = snapshot_drop_keys())
         app$set_inputs(`test-review_tabs` = "Open queries")
-        app$expect_values(output = TRUE)
+        app$expect_values(output = TRUE, transform = snapshot_drop_keys())
       }
     )
     

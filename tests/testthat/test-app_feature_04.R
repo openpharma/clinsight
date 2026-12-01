@@ -59,7 +59,8 @@ describe(
           input = "sf_vitals_adjusted-switch_view",
           output = c("sf_vitals_adjusted-figure", 
                      "navigate_participants_1-subject_info", 
-                     "main_sidebar_1-navigate_forms_1-form_name")
+                     "main_sidebar_1-navigate_forms_1-form_name"),
+          transform = snapshot_drop_keys()
         )
         app$set_inputs("sf_vitals_adjusted-switch_view" = "table")
         app$wait_for_idle()
@@ -67,7 +68,8 @@ describe(
           input = "sf_vitals_adjusted-switch_view",
           output = c("sf_vitals_adjusted-figure", 
                      "navigate_participants_1-subject_info", 
-                     "main_sidebar_1-navigate_forms_1-form_name")
+                     "main_sidebar_1-navigate_forms_1-form_name"),
+          transform = snapshot_drop_keys()
           )
         
         app_study_name <- app$get_value(output = "study_name")

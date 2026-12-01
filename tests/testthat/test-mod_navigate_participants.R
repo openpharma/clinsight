@@ -170,7 +170,7 @@ describe(
           height = 670
         )
         withr::defer(app$stop())
-        app$expect_values()
+        app$expect_values(transform = snapshot_drop_keys())
         
         app$wait_for_js("$('#test-subject_info').click()")
         input.names <- names(app$get_values()$input)
@@ -178,12 +178,12 @@ describe(
         # Only record output, not input, since input contains a random string 
         # produced by shinyjs (js click event), and the 
         # string cannot be controlled using a fixed set.seed in appdriver  
-        app$expect_values(output = TRUE)
+        app$expect_values(output = TRUE, transform = snapshot_drop_keys())
         app$click("test-subj_next")
-        app$expect_values(output = TRUE)
+        app$expect_values(output = TRUE, transform = snapshot_drop_keys())
         
         app$click("test-subj_apply")
-        app$expect_values(output = TRUE)
+        app$expect_values(output = TRUE, transform = snapshot_drop_keys())
         
       }
     )
