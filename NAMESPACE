@@ -29,18 +29,26 @@ export(run_app)
 export(test_clinsight)
 import(shiny)
 importFrom(dplyr,.data)
-importFrom(golem,activate_js)
-importFrom(golem,add_resource_path)
-importFrom(golem,bundle_resources)
-importFrom(golem,favicon)
-importFrom(golem,pkg_version)
-importFrom(golem,with_golem_options)
+importFrom(golem,
+  activate_js,
+  add_resource_path,
+  bundle_resources,
+  favicon,
+  pkg_version,
+  with_golem_options
+)
 importFrom(htmltools,htmlEscape)
 importFrom(rlang,":=")
-importFrom(shiny,NS)
-importFrom(shiny,shinyApp)
-importFrom(shiny,tagList)
-importFrom(stats,na.omit)
-importFrom(stats,setNames)
-importFrom(utils,file.edit)
-importFrom(utils,modifyList)
+importFrom(shiny,
+  NS,
+  shinyApp,
+  tagList
+)
+importFrom(stats,
+  na.omit,
+  setNames
+)
+importFrom(utils,
+  file.edit,
+  modifyList
+)
