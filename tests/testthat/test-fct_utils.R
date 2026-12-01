@@ -476,9 +476,9 @@ describe("format_test_results() works", {
         system = 0,
         real = 0.145,
         results = list(
-          expectation("success", "success message"), 
-          expectation("success", "second success message"), 
-          expectation("success", "third success message")
+          new_expectation("success", "success message"), 
+          new_expectation("success", "second success message"), 
+          new_expectation("success", "third success message")
         )
       )
     )
@@ -517,11 +517,11 @@ describe("format_test_results() works", {
         system = 0,
         real = 0.145,
         results = list(
-          modifyList(expectation("success", "success message"), list(test = "test1")), 
-          modifyList(expectation("failure", "first failure message"), list(test = "test2")), 
-          modifyList(expectation("failure", "second failure message"), list(test = "test3")),
-          modifyList(expectation("warning", "warning message"), list(test = "test-warning")),
-          modifyList(expectation("skip", "skipped test"), list(test = "test-skip"))
+          modifyList(new_expectation("success", "success message"), list(test = "test1")), 
+          modifyList(new_expectation("failure", "first failure message"), list(test = "test2")), 
+          modifyList(new_expectation("failure", "second failure message"), list(test = "test3")),
+          modifyList(new_expectation("warning", "warning message"), list(test = "test-warning")),
+          modifyList(new_expectation("skip", "skipped test"), list(test = "test-skip"))
         )
       ),
       list(
@@ -532,7 +532,7 @@ describe("format_test_results() works", {
         system = 0,
         real = 0.145,
         results = list(
-          modifyList(expectation("error", "test error"), list(test = "test-error"))
+          modifyList(new_expectation("error", "test error"), list(test = "test-error"))
         )
       )
     )
@@ -599,8 +599,8 @@ describe("format_test_results() works", {
         system = 0,
         real = 0.145,
         results = list(
-          expectation("success", "success message"), 
-          expectation("skip", "skipped test")
+          new_expectation("success", "success message"), 
+          new_expectation("skip", "skipped test")
         )
       )
     )
@@ -678,14 +678,14 @@ describe("expectation_type() works", {
   it("outputs TRUE if expectation type matches the provided type and FALSE when not", {
     types <- c("success", "failure", "warning", "error")
     lapply(types, \(x){
-      expect_true(expectation_type(expectation(x, "foo"), x))
+      expect_true(expectation_type(new_expectation(x, "foo"), x))
     })
-    expect_false(expectation_type(expectation("success", "s"), "failure"))
-    expect_false(expectation_type(expectation("failure", "f"), "success"))
+    expect_false(expectation_type(new_expectation("success", "s"), "failure"))
+    expect_false(expectation_type(new_expectation("failure", "f"), "success"))
   })
   it("errors with incorrect input", {
     expect_error(expectation_type(data.frame), "is.expectation")
-    expect_error(expectation_type(expectation("failure", "f"), "non-existing expectation"))
+    expect_error(expectation_type(new_expectation("failure", "f"), "non-existing expectation"))
   })
 })
 
