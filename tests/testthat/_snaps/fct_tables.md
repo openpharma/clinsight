@@ -1,4 +1,4 @@
-# Create_table.default() works and creates a table in wide format.: Creates expected table output
+# Create_table.default() works and creates a table in wide format. / Creates expected table output
 
     Code
       outcome
@@ -11,7 +11,7 @@
       3 ID2   Site1 <NA>      41; 26; 44 8    
       4 ID1   Site1 <NA>      17         <NA> 
 
-# create_table.continuous() works.: Produces the expected output
+# create_table.continuous() works. / Produces the expected output
 
     Code
       output
@@ -26,7 +26,7 @@
       5 ID2   Site1  <NA>                                 <NA>          "3 "          
       6 ID3   Site1  <NA>                                 <NA>          "3 "          
 
-# create_table.continuous() works.: Ignores explanation_column and unit_column if they are NULL
+# create_table.continuous() works. / Ignores explanation_column and unit_column if they are NULL
 
     Code
       output
@@ -41,7 +41,7 @@
       5 ID2   Site1  <NA>                           <NA>  "3 "                       
       6 ID3   Site1  <NA>                           <NA>  "3 "                       
 
-# create_table.general() works: creates expected table
+# create_table.general() works / creates expected table
 
     Code
       print(create_table(df, expected_columns = expected_cols), n = 25)
@@ -82,7 +82,7 @@
       #   DoseModificationNewDose <chr>, DrugDiscontDate <chr>,
       #   DrugDiscontReason <chr>, subject_status <chr>, status_label <chr>
 
-# create_table.adverse_events() works: creates expected AE table
+# create_table.adverse_events() works / creates expected AE table
 
     Code
       print(create_table(df, expected_columns = expected_cols), n = 25)
@@ -121,7 +121,7 @@
       #   `SAE End date` <chr>, `SAE Category` <chr>, `SAE Awareness date` <chr>,
       #   `SAE Date of death` <chr>, `SAE Death reason` <chr>
 
-# create_table.medication() works: creates expected medication table
+# create_table.medication() works / creates expected medication table
 
     Code
       print(create_table(df, expected_columns = expected_cols), n = 25)
@@ -157,7 +157,7 @@
       # i 258 more rows
       # i 2 more variables: `Related Medical History` <chr>, `Related AE` <chr>
 
-# create_table.medical_history() works: creates expected medical history table
+# create_table.medical_history() works / creates expected medical history table
 
     Code
       print(create_table(df, expected_columns = expected_cols), n = 25)
@@ -193,7 +193,7 @@
       # i 127 more rows
       # i 1 more variable: Comment <chr>
 
-# create_table.conc_procedures() works: creates expected table
+# create_table.conc_procedures() works / creates expected table
 
     Code
       print(create_table(df, expected_columns = expected_cols), n = 25)
@@ -207,7 +207,7 @@
       4 NLD_06_755           1 Amputation   Infection  2023-08-04   Yes     <NA>      
       # i 2 more variables: `Related Medical History` <chr>, `Related AE` <chr>
 
-# create_table.bm_cytology() works: creates expected table
+# create_table.bm_cytology() works / creates expected table
 
     Code
       print(create_table(df), n = 25)
@@ -219,7 +219,7 @@
       # i 3 more variables: `BM smear assessment` <chr>, `Auer Rods` <chr>,
       #   `Ringed Sideroblasts` <chr>
 
-# create_table.common_forms: creates expected medical history table
+# create_table.common_forms / creates expected medical history table
 
     Code
       print(create_table(df, expected_columns = expected_cols), n = 25)

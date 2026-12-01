@@ -1,4 +1,4 @@
-# get_raw_csv_data works: Produces the expected output.
+# get_raw_csv_data works / Produces the expected output.
 
     Code
       df
@@ -24,7 +24,7 @@
       #   DesignVersion <chr>, ItemValue <chr>, ItemCode <chr>, EditDateTime <chr>,
       #   EditBy <chr>, EditReason <chr>
 
-# merge_meta_with_data. Feature 1 | Merge raw data with metadata. As a user, I want to be able to merge raw data with metadata. Furthermore, I want to be able to fix suffixes and rename the limits and significance values to the standard names used in the app.: Scenario 1 - Given a data frame with raw data,I expect that the output will be the same as recorded in a snapshot.
+# merge_meta_with_data. Feature 1 | Merge raw data with metadata. As a user, I want to be able to merge raw data with metadata. Furthermore, I want to be able to fix suffixes and rename the limits and significance values to the standard names used in the app. / Scenario 1 - Given a data frame with raw data,I expect that the output will be the same as recorded in a snapshot.
 
     Code
       df[c(1, 1000, 2000, 3000, 4000, 5000), ]
@@ -67,7 +67,7 @@
       #   item_group <chr>, item_unit <chr>, lower_lim <dbl>, upper_lim <dbl>,
       #   item_value <chr>, significance <chr>, reason_notdone <chr>, region <chr>
 
-# get_appdata works: produces the expected output
+# get_appdata works / produces the expected output
 
     Code
       get_appdata(clinsightful_data, metadata)

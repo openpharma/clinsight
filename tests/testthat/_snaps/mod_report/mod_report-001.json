@@ -3,12 +3,8 @@
     "test-report-create_report": 1,
     "test-report-include_from_date": "2023-01-01",
     "test-report-report_type": "session",
-    "test-report-review_completed_table_cell_clicked": {
-
-    },
-    "test-report-review_completed_table_cells_selected": [
-
-    ],
+    "test-report-review_completed_table_cell_clicked": {},
+    "test-report-review_completed_table_cells_selected": [],
     "test-report-review_completed_table_columns_selected": null,
     "test-report-review_completed_table_rows_all": 1,
     "test-report-review_completed_table_rows_current": 1,
@@ -17,9 +13,7 @@
     "test-report-review_completed_table_state": {
       "start": 0,
       "length": 99,
-      "order": [
-
-      ],
+      "order": [],
       "search": {
         "search": "",
         "smart": true,
@@ -162,9 +156,7 @@
               "targets": 6
             }
           ],
-          "order": [
-
-          ],
+          "order": [],
           "autoWidth": false,
           "orderClasses": false,
           "ajax": {
@@ -180,130 +172,9 @@
           "target": "row",
           "selectable": null
         }
-      },
-      "evals": [
-        "options.initComplete",
-        "options.ajax.data"
-      ],
-      "jsHooks": [
-
-      ],
-      "deps": [
-        {
-          "name": "jquery",
-          "version": "3.6.0",
-          "src": {
-            "href": "jquery-3.6.0"
-          },
-          "meta": null,
-          "script": "jquery-3.6.0.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "dt-core-bootstrap5",
-          "version": "1.13.6",
-          "src": {
-            "href": "dt-core-bootstrap5-1.13.6"
-          },
-          "meta": null,
-          "script": [
-            "js/jquery.dataTables.min.js",
-            "js/dataTables.bootstrap5.min.js"
-          ],
-          "stylesheet": "css/dataTables.bootstrap5.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "bootstrap",
-          "version": "5.3.1",
-          "src": {
-            "href": "bootstrap-5.3.1"
-          },
-          "meta": {
-            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no"
-          },
-          "script": "bootstrap.bundle.min.js",
-          "stylesheet": "bootstrap.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": true
-        },
-        {
-          "name": "bs3compat",
-          "version": "0.9.0",
-          "src": {
-            "href": "bs3compat-0.9.0"
-          },
-          "meta": null,
-          "script": [
-            "transition.js",
-            "tabs.js",
-            "bs3compat.js"
-          ],
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "dt-ext-scroller-bootstrap5",
-          "version": "1.13.6",
-          "src": {
-            "href": "dt-ext-scroller-bootstrap5-1.13.6"
-          },
-          "meta": null,
-          "script": [
-            "js/dataTables.scroller.min.js",
-            "js/scroller.bootstrap5.min.js"
-          ],
-          "stylesheet": "css/scroller.bootstrap5.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "dt-ext-colreorder-bootstrap5",
-          "version": "1.13.6",
-          "src": {
-            "href": "dt-ext-colreorder-bootstrap5-1.13.6"
-          },
-          "meta": null,
-          "script": [
-            "js/dataTables.colReorder.min.js",
-            "js/colReorder.bootstrap5.min.js"
-          ],
-          "stylesheet": "css/colReorder.bootstrap5.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "crosstalk",
-          "version": "1.2.1",
-          "src": {
-            "href": "crosstalk-1.2.1"
-          },
-          "meta": null,
-          "script": "js/crosstalk.min.js",
-          "stylesheet": "css/crosstalk.min.css",
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        }
-      ]
+      }
     },
     "test-report-user_name": "Include activity from:\n <b>Test user (Medical Monitor)<\/b>"
   },
-  "export": {
-
-  }
+  "export": {}
 }

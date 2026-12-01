@@ -1,4 +1,4 @@
-# get_meta_vars collects data and metadata in one list object: creates expected output
+# get_meta_vars collects data and metadata in one list object / creates expected output
 
     Code
       get_meta_vars(appdata, metadata)
