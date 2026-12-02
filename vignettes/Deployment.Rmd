@@ -50,6 +50,8 @@ The following are the most important arguments in the `golem-config.yml` file fo
 -   `allow_listing_download`: Logical, `TRUE` if users are permitted to download listings from the ClinSight application directly to Excel for sharing (or other uses).
 -   `allow_query_inputs`: Logical, \`TRUE\` to permit users to submit and track queries within the application's database.
 -   `allow_to_query`: List of role ids (see `user_roles`) which are allowed to raise a query and close a query. Only effective if `allow_query_inputs` is `TRUE`. Note that every user with a valid name and role can respond to a query, regardless of their role being listed here.
+-   `show_timeline_common_forms`: Logical, `TRUE` (default) to show the timeline above the common forms (such as adverse events) when the app starts. Users can still switch it on or off in the app.
+-   `show_timeline_study_forms`: Logical, `TRUE` to show the timeline above the study forms (such as vital signs) when the app starts. Defaults to `FALSE`.
 
 ### Setting configurations
 

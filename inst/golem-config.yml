@@ -14,6 +14,8 @@ default:
   allow_to_query: [admin, medical_monitor]
   allow_listing_download: TRUE
   allow_query_inputs: TRUE
+  show_timeline_common_forms: TRUE
+  show_timeline_study_forms: FALSE
   study_logo: assets/study_logo.png
 dev:
   golem_wd: !expr golem::pkg_path()
