@@ -104,6 +104,20 @@ mod_go_to_form_server <- function(
         warning("subject_id in table not in list of known subject ids. 
                 Go to form aborted.")
       )
+      if(!is.null(form_name)) {
+        # Validate the form before changing any navigation state, so that an 
+        # aborted navigation does not leave the app half-way updated.
+        sel_form <- selected_row[[form_name]]
+        if(is.null(sel_form) || length(sel_form) != 1 || is.na(sel_form) || 
+           sel_form == "") return(
+          warning("No valid active form selected. Go to form aborted.")
+        )
+        if(!sel_form %in% all_forms$form) {
+          msg <- paste0("Form '", sel_form, "' not found. Go to form aborted.")
+          showNotification(msg, id = ns("go_to_form_error"), type = "error", duration = 5)
+          return(warning(msg))
+        }
+      }
       if(row_subject != r$subject_id){
         cat("patient selection changed\n")
         r$subject_id <- row_subject 
@@ -113,11 +127,7 @@ mod_go_to_form_server <- function(
         navinfo$active_tab <- with(all_forms, main_tab[1])
         navinfo$active_form <- with(all_forms, form[1])
       } else {
-        sel_form <- selected_row[[form_name]]
         navinfo$active_form <- sel_form 
-        if(is.null(navinfo$active_form) || navinfo$active_form == "") return(
-          warning("No valid active form selected. Go to form aborted.")
-        )
         navinfo$active_tab  <- with(all_forms, main_tab[form == sel_form])
       }
       navinfo$trigger_page_change <- sum(c(navinfo$trigger_page_change, 1))

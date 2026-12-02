@@ -1,5 +1,9 @@
 # clinsight (development version)
 
+## Bug fixes
+
+- Navigating to a form from a table row is now aborted with a notification if the form is unknown, without changing the selected subject or form.
+
 # clinsight 0.4.0
 
 ## Changed
