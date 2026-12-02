@@ -146,6 +146,9 @@ mod_review_forms_server <- function(
     })
     
     review_indeterminate <- reactiveVal()
+    # Mirrors the form-level checkbox. Needed because the checkbox is also set
+    # from the server via JavaScript, which does not update `input$form_reviewed`.
+    form_reviewed <- reactiveVal()
     
     observeEvent(review_indeterminate(), {
       shinyjs::runjs(sprintf(
@@ -169,6 +172,7 @@ mod_review_forms_server <- function(
       shinyjs::runjs(sprintf(
         "$('#%s').prop('checked', %s)", 
         ns("form_reviewed"), tolower(identical(review_status, "Yes"))))
+      form_reviewed(identical(review_status, "Yes"))
       review_indeterminate(length(review_status) > 1)
     }) |>
       bindEvent(active_form(), session$userData$pending_review_records[[active_form()]])
@@ -182,6 +186,7 @@ mod_review_forms_server <- function(
     })
     
     observeEvent(input$form_reviewed, {
+      form_reviewed(input$form_reviewed)
       session$userData$pending_form_review_status[[active_form()]] <- input$form_reviewed
       
       session$userData$pending_review_records[[active_form()]] <-
@@ -217,6 +222,7 @@ mod_review_forms_server <- function(
         ns("form_reviewed"), 
         tolower(identical(review_status, "Yes"))
       ))
+      form_reviewed(identical(review_status, "Yes"))
       shinyjs::runjs(sprintf(
         "$('#%s').prop('indeterminate', %s)", 
         ns("form_reviewed"), 
@@ -300,7 +306,7 @@ mod_review_forms_server <- function(
     review_save_error <- reactiveVal(FALSE)
     save_review_confirmed <- reactiveVal(0)
     
-    modal_confirm_saving <- function(form = active_form(), reviewed = input$form_reviewed){
+    modal_confirm_saving <- function(form = active_form(), reviewed = form_reviewed()){
       review_status_message <- if(isTRUE(reviewed)) "reviewed" else "not reviewed"
       modalDialog(
         title = bslib::card_header(icon("triangle-exclamation"), "Warning"),
@@ -454,7 +460,7 @@ mod_review_forms_server <- function(
         any(review_data_active()[["reviewed"]] != "Yes"),
         "Form already reviewed"
       ))
-      validate(need(input$form_reviewed, "Requires review"))
+      validate(need(form_reviewed(), "Requires review"))
     })
     
     shiny::exportTestValues(

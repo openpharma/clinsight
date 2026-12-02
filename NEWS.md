@@ -1,5 +1,9 @@
 # clinsight (development version)
 
+## Bug fixes
+
+- The save confirmation in form-level review now shows the correct status when all rows were marked as reviewed one by one, instead of with the form checkbox.
+
 # clinsight 0.4.0
 
 ## Changed
