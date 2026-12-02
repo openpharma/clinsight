@@ -222,6 +222,34 @@ describe(
       }
     )
     
+    it(
+      "Scenario 9 - Unknown form name. Warns and aborts without changing the 
+      selected subject or form if the form name is not one of the known forms", 
+      {
+        test_args <- list(
+          r = reactiveValues(subject_id = "Subj1", filtered_subjects = c("Subj1", "Subj2")),
+          navinfo = reactiveValues(active_form = "Adverse events"), 
+          navtable = reactiveVal(
+            data.frame("subject_id" = "Subj2", "item_group" = "Unknown form")
+          ),
+          tablerow = reactiveVal(1),
+          all_forms = data.frame("main_tab" = "Common events", "form" = "Adverse events"),
+          form_name = "item_group"
+        )
+        testServer(mod_go_to_form_server, args = test_args, {
+          ns <- session$ns
+          session$setInputs(go_to_form = 1)
+          expect_warning(
+            session$setInputs(go_to_form = 2),
+            "Form 'Unknown form' not found. Go to form aborted"
+          )
+          expect_equal(r$subject_id, "Subj1")
+          expect_equal(navinfo$active_form, "Adverse events")
+          expect_null(navinfo$trigger_page_change)
+        })
+      }
+    )
+    
   }
 )
 
