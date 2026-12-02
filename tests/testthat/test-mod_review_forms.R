@@ -705,3 +705,58 @@ describe(
     )
   }
 )
+describe(
+  "mod_review_forms. Feature 6 | Keep the form-level review status in sync 
+    when all rows are reviewed one by one. 
+    As a user, I want the save confirmation to show the correct review status, 
+    also when I marked every row as reviewed instead of using the form checkbox", 
+  {
+    it(
+      "Scenario 1 - All rows marked as reviewed individually. Given test review 
+        data with patient '885' and [active_form] set to 'Adverse events', 
+        and all rows of that form marked as reviewed in the pending review 
+        records (the form checkbox is then checked via JavaScript, which does 
+        not update [input$form_reviewed]), 
+        I expect that [form_reviewed] is TRUE, 
+        and that the save confirmation states that the form will be 'reviewed'.", 
+      {
+        temp_path <- withr::local_tempfile(fileext = ".sqlite")
+        file.copy(test_path("fixtures", "review_testdb.sqlite"), temp_path) 
+        testargs <- list(
+          r = reactiveValues(
+            user_name = "test_name",
+            user_role = "Medical Monitor",
+            subject_id = "885",
+            review_data = do.call(reactiveValues, split_review_data(temp_path))
+          ),
+          active_form = reactiveVal("Adverse events"),
+          active_tab = reactiveVal("Common forms"),
+          review_required_data = data.frame(
+            "item_group" = "Adverse events", 
+            "review_required" = TRUE
+          ),
+          db_path = temp_path
+        )
+        
+        testServer(mod_review_forms_server, args = testargs, {
+          session$userData$pending_review_records <- reactiveValues()
+          session$userData$pending_form_review_status <- reactiveValues()
+          session$userData$review_type <- reactiveVal("form")
+          session$setInputs(review_type = "form")
+          expect_false(form_reviewed())
+          
+          session$userData$pending_review_records[["Adverse events"]] <- 
+            data.frame(id = review_data_active()$id, reviewed = "Yes")
+          session$flushReact()
+          
+          expect_null(input$form_reviewed)
+          expect_true(form_reviewed())
+          expect_false(review_indeterminate())
+          modal_text <- as.character(modal_confirm_saving())
+          expect_match(modal_text, "<b>reviewed</b>", fixed = TRUE)
+          expect_no_match(modal_text, "not reviewed", fixed = TRUE)
+        })
+      }
+    )
+  }
+)
