@@ -1,5 +1,9 @@
 # clinsight (development version)
 
+## Bug fixes
+
+- Database connections now wait up to 5 seconds for a lock instead of failing immediately with 'database is locked' when multiple users save at the same time.
+
 # clinsight 0.4.0
 
 ## Changed
