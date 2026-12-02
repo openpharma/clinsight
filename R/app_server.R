@@ -265,7 +265,7 @@ app_server <- function(
       bslib::input_switch(
         id = "cf_toggle_timeline",
         label = span(icon("timeline"), "Timeline"),
-        value = TRUE,
+        value = get_timeline_default("common_forms"),
         width = "auto"
       ) |> 
         htmltools::tagAppendAttributes(class = "mb-0")
@@ -279,7 +279,7 @@ app_server <- function(
       bslib::input_switch(
         id = "sf_toggle_timeline",
         label = span(icon("timeline"), "Timeline"),
-        value = FALSE,
+        value = get_timeline_default("study_forms"),
         width = "auto"
       ) |> 
         htmltools::tagAppendAttributes(class = "mb-0")

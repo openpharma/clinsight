@@ -1,5 +1,9 @@
 # clinsight (development version)
 
+## Changed
+
+- The default state of the timeline switches can now be set in the config with `show_timeline_common_forms` and `show_timeline_study_forms` (#274). The defaults are unchanged: the timeline is shown for common forms and hidden for study forms.
+
 # clinsight 0.4.0
 
 ## Changed

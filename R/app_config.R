@@ -43,3 +43,34 @@ get_golem_config <- function(
     use_parent = use_parent
   )
 }
+
+#' Get the default state of a timeline switch
+#'
+#' Reads the default state of the timeline switch from the config
+#' (`show_timeline_common_forms` or `show_timeline_study_forms`). Falls back to
+#' showing the timeline for common forms and hiding it for study forms if the
+#' config value is not set.
+#'
+#' @param form_type Character, either `"common_forms"` or `"study_forms"`.
+#' @param ... Other arguments passed to [get_golem_config()].
+#'
+#' @return A logical of length one.
+#' @noRd
+get_timeline_default <- function(
+    form_type = c("common_forms", "study_forms"), 
+    ...
+){
+  form_type <- match.arg(form_type)
+  config_name <- paste0("show_timeline_", form_type)
+  fallback <- form_type == "common_forms"
+  value <- get_golem_config(config_name, ...)
+  if (is.null(value)) return(fallback)
+  if (!is.logical(value) || length(value) != 1 || is.na(value)) {
+    warning(
+      "Config value '", config_name, "' should be TRUE or FALSE. ", 
+      "Using the default (", fallback, ") instead."
+    )
+    return(fallback)
+  }
+  value
+}

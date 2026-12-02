@@ -86,3 +86,36 @@ describe(
     })
   }
 )
+
+describe("get_timeline_default() works", {
+  write_config <- function(lines) {
+    config_file <- withr::local_tempfile(fileext = ".yml", .local_envir = parent.frame())
+    writeLines(c("default:", lines), config_file)
+    config_file
+  }
+  it("uses the defaults in the package config", {
+    expect_true(get_timeline_default("common_forms"))
+    expect_false(get_timeline_default("study_forms"))
+  })
+  it("falls back to TRUE for common forms and FALSE for study forms if not set", {
+    config_file <- write_config("  app_prod: no")
+    expect_true(get_timeline_default("common_forms", file = config_file))
+    expect_false(get_timeline_default("study_forms", file = config_file))
+  })
+  it("uses the values set in the config", {
+    config_file <- write_config(c(
+      "  show_timeline_common_forms: FALSE",
+      "  show_timeline_study_forms: TRUE"
+    ))
+    expect_false(get_timeline_default("common_forms", file = config_file))
+    expect_true(get_timeline_default("study_forms", file = config_file))
+  })
+  it("warns and uses the fallback if the config value is not a single logical", {
+    config_file <- write_config("  show_timeline_study_forms: maybe")
+    expect_warning(
+      expect_false(get_timeline_default("study_forms", file = config_file)),
+      "should be TRUE or FALSE"
+    )
+  })
+})
+
