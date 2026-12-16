@@ -16,3 +16,4 @@ A function(lines) -> lines, usable as \code{transform} in
 \description{
 Create a snapshot transform that removes JSON keys
 }
+\keyword{internal}

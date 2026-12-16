@@ -868,6 +868,7 @@ split_review_data <- function(db_path, forms) {
 #' @return A function(lines) -> lines, usable as `transform` in
 #'   `app$expect_values()`.
 #'   
+#' @keywords internal   
 snapshot_drop_keys <- function(
     keys = c("deps", "evals", "jsHooks")
     ) {
