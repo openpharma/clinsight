@@ -230,6 +230,7 @@ describe(
         app$set_inputs(`test-show_all_data` = TRUE)
         app$expect_values(output = TRUE, transform = snapshot_drop_keys())
         app$set_inputs(`test-review_tabs` = "Open queries")
+        app$wait_for_idle()
         app$expect_values(output = TRUE, transform = snapshot_drop_keys())
       }
     )

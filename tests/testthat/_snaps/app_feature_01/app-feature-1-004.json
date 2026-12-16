@@ -2598,6 +2598,116 @@
         "base_url": "https://plot.ly"
       }
     },
+    "sf_vital_signs-review_form_tbl-table": {
+      "x": {
+        "style": "bootstrap5",
+        "filter": "none",
+        "vertical": false,
+        "extensions": [
+          "Buttons",
+          "Scroller",
+          "ColReorder"
+        ],
+        "container": "<table class=\"table table-striped table-hover row-border order-column display\">\n  <thead>\n    <tr>\n      <th><span class=\"cs-span-overflow\" title=\"Reviewed\">Reviewed<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Subject\">Subject<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Event\">Event<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Date\">Date<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Systolic blood pressure\">Systolic blood pressure<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Diastolic blood pressure\">Diastolic blood pressure<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Pulse\">Pulse<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Resp\">Resp<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Temperature\">Temperature<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Weight change since screening\">Weight change since screening<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"BMI\">BMI<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Weight\">Weight<\/span><\/th>\n    <\/tr>\n  <\/thead>\n<\/table>",
+        "options": {
+          "scrollY": 400,
+          "scrollX": true,
+          "scroller": true,
+          "deferRender": true,
+          "scrollCollapse": true,
+          "colReorder": {
+            "enable": true,
+            "realtime": false,
+            "fixedColumnsLeft": 1
+          },
+          "columnDefs": [
+            {
+              "targets": 0,
+              "orderable": false,
+              "render": "checkboxRender"
+            },
+            {
+              "targets": 1,
+              "visible": false
+            },
+            {
+              "name": "row_review_status",
+              "targets": 0
+            },
+            {
+              "name": "subject_id",
+              "targets": 1
+            },
+            {
+              "name": "event_name",
+              "targets": 2
+            },
+            {
+              "name": "event_date",
+              "targets": 3
+            },
+            {
+              "name": "Systolic blood pressure",
+              "targets": 4
+            },
+            {
+              "name": "Diastolic blood pressure",
+              "targets": 5
+            },
+            {
+              "name": "Pulse",
+              "targets": 6
+            },
+            {
+              "name": "Resp",
+              "targets": 7
+            },
+            {
+              "name": "Temperature",
+              "targets": 8
+            },
+            {
+              "name": "Weight change since screening",
+              "targets": 9
+            },
+            {
+              "name": "BMI",
+              "targets": 10
+            },
+            {
+              "name": "Weight",
+              "targets": 11
+            }
+          ],
+          "rowCallback": "rowCallback",
+          "initComplete": "function() {\n$(this.api().table().container()).find('.header').html(\"Vital signs\")\n}",
+          "dom": "Bf<\"header h5\">ti",
+          "buttons": [
+            {
+              "extend": "excel",
+              "text": "<i class=\"fa-solid fa-download\"><\/i>",
+              "action": "hiddenDownloadHandlerTrigger"
+            }
+          ],
+          "order": [],
+          "autoWidth": false,
+          "orderClasses": false,
+          "ajax": {
+            "type": "POST",
+            "data": "function(d) {\nd.search.caseInsensitive = true;\nd.search.smart = true;\nd.escape = false;\nvar encodeAmp = function(x) { x.value = x.value.replace(/&/g, \"%26\"); }\nencodeAmp(d.search);\n$.each(d.columns, function(i, v) {encodeAmp(v.search);});\n}"
+          },
+          "serverSide": true,
+          "processing": true
+        },
+        "callback": "function(table) {\ncheckboxCallback(table);\n}",
+        "selection": {
+          "mode": "none",
+          "selected": null,
+          "target": "row",
+          "selectable": null
+        }
+      }
+    },
     "study_name": "",
     "user_info": "test user"
   }

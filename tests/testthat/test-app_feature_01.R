@@ -110,6 +110,7 @@ describe(
          )
          
          app$set_inputs("sf_vital_signs-switch_view" = "table")
+         app$wait_for_idle()
          output_names <- names(app$get_values(output = TRUE)$output) |> 
            vector_select(exclude = output_to_exclude)
          
