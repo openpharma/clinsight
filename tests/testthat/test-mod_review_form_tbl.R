@@ -147,6 +147,7 @@ describe(
           height = 955
         )
         withr::defer(app$stop())
+        app$wait_for_idle()
         table_output <- app$get_value(output = "test-table")
         expect_true(inherits(table_output, "json"))
         expect_equal(
