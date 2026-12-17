@@ -49,7 +49,8 @@ describe(
           output = vector_select(
             output_names, 
             exclude = c("visit_figure", "sf_vital_signs-figure", "start_page_1-overview_table")
-          )
+          ),
+          transform = snapshot_drop_keys()
         )
         app$set_inputs(
           "main_sidebar_1-write_query-query_select_item" = "Weight",
@@ -124,7 +125,8 @@ describe(
             # Also, these are already captured in app-feature_01
             exclude = c("visit_figure", "sf_vital_signs-figure",
                         "timeline_fig-timeline", "start_page_1-overview_table")
-          )
+          ),
+          transform = snapshot_drop_keys()
         )
         app$click("main_sidebar_1-write_query-query_add_input")
         app$wait_for_idle()
@@ -158,6 +160,7 @@ describe(
       {
         ### View first query:
         app$set_inputs(main_tabs = "Queries")
+        app$wait_for_idle()
         app$set_inputs(
           "queries_1-queries_rows_selected" = 1, 
           allow_no_input_binding_ = TRUE
@@ -166,7 +169,8 @@ describe(
         
         ####### snap feature-3-003
         app$expect_values(
-          output = vector_select(output_names, include = "queries_1")
+          output = vector_select(output_names, include = "queries_1"),
+          transform = snapshot_drop_keys()
         )
         ### Follow-up on first query:
         app$set_inputs("queries_1-query_follow_up_1-query_follow_up_text" = 
@@ -181,7 +185,8 @@ describe(
         ####### snap feature-3-004
         output_names_2 <- names(app$get_values(output = TRUE)$output)
         app$expect_values(
-          output = vector_select(output_names_2, include = "queries_1")
+          output = vector_select(output_names_2, include = "queries_1"),
+          transform = snapshot_drop_keys()
         )
         user_db <- app$get_value(export = "user_db")
         query_database_data <- collect_query_data(user_db)
@@ -221,7 +226,8 @@ describe(
         
         ####### snap feature-3-005
         app$expect_values(
-          output = vector_select(output_names, include = "queries_1")
+          output = vector_select(output_names, include = "queries_1"),
+          transform = snapshot_drop_keys()
         )
         user_db <- app$get_value(export = "user_db")
         query_database_data <- collect_query_data(user_db)

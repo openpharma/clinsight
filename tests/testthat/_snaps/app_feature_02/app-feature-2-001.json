@@ -22,9 +22,9 @@
         },
         {
           "name": "htmltools-fill",
-          "version": "0.5.8.1",
+          "version": "0.5.9",
           "src": {
-            "href": "htmltools-fill-0.5.8.1"
+            "href": "htmltools-fill-0.5.9"
           },
           "meta": null,
           "script": null,
@@ -35,9 +35,9 @@
         },
         {
           "name": "bslib-component-js",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-component-js-0.9.0"
+            "href": "bslib-component-js-0.12.0"
           },
           "meta": null,
           "script": [
@@ -56,9 +56,9 @@
         },
         {
           "name": "bslib-component-css",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-component-css-0.9.0"
+            "href": "bslib-component-css-0.12.0"
           },
           "meta": null,
           "script": null,
@@ -70,9 +70,9 @@
         },
         {
           "name": "bslib-tag-require",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-tag-require-0.9.0"
+            "href": "bslib-tag-require-0.12.0"
           },
           "meta": null,
           "script": "tag-require.js",
@@ -174,7 +174,7 @@
       ]
     },
     "main_sidebar_1-clinsight_version": "_dev_version_",
-    "main_sidebar_1-navigate_forms_1-form_name": "<center>Vital signs<\/center>",
+    "main_sidebar_1-navigate_forms_1-form_name": "Vital signs",
     "main_sidebar_1-review_forms_1-progress_bar": {
       "completed": 8,
       "unmarking": 0,
@@ -211,9 +211,9 @@
         },
         {
           "name": "htmltools-fill",
-          "version": "0.5.8.1",
+          "version": "0.5.9",
           "src": {
-            "href": "htmltools-fill-0.5.8.1"
+            "href": "htmltools-fill-0.5.9"
           },
           "meta": null,
           "script": null,
@@ -224,9 +224,9 @@
         },
         {
           "name": "bslib-component-js",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-component-js-0.9.0"
+            "href": "bslib-component-js-0.12.0"
           },
           "meta": null,
           "script": [
@@ -245,9 +245,9 @@
         },
         {
           "name": "bslib-component-css",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-component-css-0.9.0"
+            "href": "bslib-component-css-0.12.0"
           },
           "meta": null,
           "script": null,
@@ -259,9 +259,9 @@
         },
         {
           "name": "bslib-tag-require",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-tag-require-0.9.0"
+            "href": "bslib-tag-require-0.12.0"
           },
           "meta": null,
           "script": "tag-require.js",
@@ -1015,9 +1015,9 @@
         ],
         "layout": {
           "margin": {
-            "t": 37.538981904278714,
+            "t": 37.917808219178085,
             "r": 7.3059360730593621,
-            "b": 36.881447657703376,
+            "b": 37.260273972602747,
             "l": 43.105022831050235
           },
           "plot_bgcolor": "rgba(255,255,255,1)",
@@ -1329,7 +1329,7 @@
           "shapes": [
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
                 "width": 0.66417600664176002,
@@ -1363,7 +1363,7 @@
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
                 "width": 0.66417600664176002,
@@ -1397,7 +1397,7 @@
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
                 "width": 0.66417600664176002,
@@ -1431,7 +1431,7 @@
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
                 "width": 0.66417600664176002,
@@ -1465,7 +1465,7 @@
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
                 "width": 0.66417600664176002,
@@ -1499,7 +1499,7 @@
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
                 "width": 0.66417600664176002,
@@ -1533,7 +1533,7 @@
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
                 "width": 0.66417600664176002,
@@ -1567,7 +1567,7 @@
             },
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
                 "width": 0.66417600664176002,
@@ -2136,9 +2136,9 @@
         },
         {
           "name": "crosstalk",
-          "version": "1.2.1",
+          "version": "1.2.2",
           "src": {
-            "href": "crosstalk-1.2.1"
+            "href": "crosstalk-1.2.2"
           },
           "meta": null,
           "script": "js/crosstalk.min.js",
@@ -2149,9 +2149,9 @@
         },
         {
           "name": "plotly-htmlwidgets-css",
-          "version": "2.11.1",
+          "version": "2.25.2",
           "src": {
-            "href": "plotly-htmlwidgets-css-2.11.1"
+            "href": "plotly-htmlwidgets-css-2.25.2"
           },
           "meta": null,
           "script": null,
@@ -2162,9 +2162,9 @@
         },
         {
           "name": "plotly-main",
-          "version": "2.11.1",
+          "version": "2.25.2",
           "src": {
-            "href": "plotly-main-2.11.1"
+            "href": "plotly-main-2.25.2"
           },
           "meta": null,
           "script": "plotly-latest.min.js",

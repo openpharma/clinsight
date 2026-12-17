@@ -21,7 +21,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -45,7 +45,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -67,19 +67,19 @@
               100
             ],
             "y": [
-              0.48571428571428654,
-              0.42857142857142855,
-              0.34285714285714369,
-              0.48571428571428654,
-              0.37142857142857061,
-              0.2857142857142857,
-              0.51428571428571346
+              0.485714285714287,
+              0.428571428571429,
+              0.342857142857144,
+              0.485714285714287,
+              0.371428571428571,
+              0.285714285714286,
+              0.514285714285713
             ],
             "text": "",
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 3.7795275590551185,
+              "width": 3.77952755905512,
               "color": "rgba(0,0,0,1)",
               "dash": "solid"
             },
@@ -97,9 +97,9 @@
               86
             ],
             "y": [
-              0.42857142857142855,
-              0.48571428571428654,
-              0.2857142857142857
+              0.428571428571429,
+              0.485714285714287,
+              0.285714285714286
             ],
             "text": [
               "<b>BEL_04_133<\/b><br />2023-07-05<br />Visit 1 (day 30)<br />Value: 36.5 °C<br />Limits: 35-38.5<br />within limits",
@@ -112,10 +112,10 @@
               "autocolorscale": false,
               "color": "rgba(26,150,65,1)",
               "opacity": 1,
-              "size": 15.118110236220474,
+              "size": 15.1181102362205,
               "symbol": "circle",
               "line": {
-                "width": 1.8897637795275593,
+                "width": 1.88976377952756,
                 "color": "rgba(0,0,0,1)"
               }
             },
@@ -136,10 +136,10 @@
               100
             ],
             "y": [
-              0.48571428571428654,
-              0.34285714285714369,
-              0.37142857142857061,
-              0.51428571428571346
+              0.485714285714287,
+              0.342857142857144,
+              0.371428571428571,
+              0.514285714285713
             ],
             "text": [
               "<b>BEL_04_133<\/b><br />2023-06-05<br />Screening (day 0)<br />Value: 36.7 °C<br />Limits: 35-38.5<br />within limits",
@@ -153,10 +153,10 @@
               "autocolorscale": false,
               "color": "rgba(26,150,65,1)",
               "opacity": 1,
-              "size": 7.559055118110237,
+              "size": 7.55905511811024,
               "symbol": "circle",
               "line": {
-                "width": 1.8897637795275593,
+                "width": 1.88976377952756,
                 "color": "rgba(0,0,0,1)"
               }
             },
@@ -172,17 +172,17 @@
         ],
         "layout": {
           "margin": {
-            "t": 50.258086796362392,
-            "r": 7.3059360730593621,
-            "b": 49.600552549787054,
-            "l": 48.949771689497723
+            "t": 37.9178082191781,
+            "r": 7.30593607305936,
+            "b": 37.2602739726027,
+            "l": 48.9497716894977
           },
           "plot_bgcolor": "rgba(255,255,255,1)",
           "paper_bgcolor": "rgba(255,255,255,1)",
           "font": {
             "color": "rgba(0,0,0,1)",
             "family": "",
-            "size": 14.611872146118724
+            "size": 14.6118721461187
           },
           "xaxis": {
             "domain": [
@@ -206,7 +206,7 @@
             ],
             "tickvals": [
               0,
-              24.999999999999996,
+              25,
               50,
               75,
               100
@@ -222,13 +222,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.689497716894984
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -253,7 +253,7 @@
               "font": {
                 "color": "rgba(0,0,0,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -261,7 +261,7 @@
               "xanchor": "center",
               "yanchor": "top",
               "annotationType": "axis",
-              "yshift": -21.917808219178088
+              "yshift": -21.9178082191781
             },
             {
               "text": "Scaled value (>1 or <0 is out of range)",
@@ -273,7 +273,7 @@
               "font": {
                 "color": "rgba(0,0,0,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -281,7 +281,7 @@
               "xanchor": "right",
               "yanchor": "center",
               "annotationType": "axis",
-              "xshift": -33.607305936073068
+              "xshift": -33.6073059360731
             },
             {
               "text": "Temperature",
@@ -293,7 +293,7 @@
               "font": {
                 "color": "rgba(26,26,26,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -311,8 +311,8 @@
             "type": "linear",
             "autorange": false,
             "range": [
-              -0.14999999999999999,
-              1.1000000000000001
+              -0.15,
+              1.1
             ],
             "tickmode": "array",
             "ticktext": [
@@ -326,8 +326,8 @@
               0,
               0.25,
               0.5,
-              0.74999999999999989,
-              0.99999999999999989
+              0.75,
+              1
             ],
             "categoryorder": "array",
             "categoryarray": [
@@ -340,13 +340,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -354,7 +354,7 @@
             "linewidth": 0,
             "showgrid": true,
             "gridcolor": "rgba(204,204,204,1)",
-            "gridwidth": 0.66417600664176002,
+            "gridwidth": 0.66417600664176,
             "zeroline": false,
             "anchor": "x",
             "title": "",
@@ -363,10 +363,10 @@
           "shapes": [
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
@@ -382,7 +382,7 @@
               "fillcolor": "transparent",
               "line": {
                 "color": "transparent",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
@@ -391,7 +391,7 @@
               "x0": 0,
               "x1": 1,
               "y0": 0,
-              "y1": 26.301369863013704,
+              "y1": 26.3013698630137,
               "yanchor": 1,
               "ysizemode": "pixel"
             }
@@ -400,11 +400,11 @@
           "legend": {
             "bgcolor": "rgba(255,255,255,1)",
             "bordercolor": "transparent",
-            "borderwidth": 1.8897637795275593,
+            "borderwidth": 1.88976377952756,
             "font": {
               "color": "rgba(0,0,0,1)",
               "family": "",
-              "size": 11.689497716894984
+              "size": 11.689497716895
             }
           },
           "hovermode": "closest",
@@ -425,7 +425,7 @@
           "persistent": false,
           "dynamic": false,
           "selectize": false,
-          "opacityDim": 0.20000000000000001,
+          "opacityDim": 0.2,
           "selected": {
             "opacity": 1
           },
@@ -445,93 +445,7 @@
           "plotly_sunburstclick"
         ],
         "base_url": "https://plot.ly"
-      },
-      "evals": [
-
-      ],
-      "jsHooks": [
-
-      ],
-      "deps": [
-        {
-          "name": "setprototypeof",
-          "version": "0.1",
-          "src": {
-            "href": "setprototypeof-0.1"
-          },
-          "meta": null,
-          "script": "setprototypeof.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "typedarray",
-          "version": "0.1",
-          "src": {
-            "href": "typedarray-0.1"
-          },
-          "meta": null,
-          "script": "typedarray.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "jquery",
-          "version": "3.5.1",
-          "src": {
-            "href": "jquery-3.5.1"
-          },
-          "meta": null,
-          "script": "jquery.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "crosstalk",
-          "version": "1.2.1",
-          "src": {
-            "href": "crosstalk-1.2.1"
-          },
-          "meta": null,
-          "script": "js/crosstalk.min.js",
-          "stylesheet": "css/crosstalk.min.css",
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "plotly-htmlwidgets-css",
-          "version": "2.11.1",
-          "src": {
-            "href": "plotly-htmlwidgets-css-2.11.1"
-          },
-          "meta": null,
-          "script": null,
-          "stylesheet": "plotly-htmlwidgets.css",
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "plotly-main",
-          "version": "2.11.1",
-          "src": {
-            "href": "plotly-main-2.11.1"
-          },
-          "meta": null,
-          "script": "plotly-latest.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        }
-      ]
+      }
     }
   }
 }

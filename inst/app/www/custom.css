@@ -65,6 +65,12 @@
   height:100%;
 }
 
+.nav-forms-custom {
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  width: 100%;
+}
 
 .top-widgets-custom {
   display:flex;
