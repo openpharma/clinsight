@@ -1,5 +1,9 @@
 # clinsight (development version)
 
+## Bug fixes
+
+- Missing values in tables are now shown as missing when laboratory limits are shown, instead of as `NA (lower-upper)`.
+
 # clinsight 0.4.0
 
 ## Changed
