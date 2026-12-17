@@ -1,4 +1,4 @@
-# clean_event_metadata() works: works with only event_id and adds other required columns
+# clean_event_metadata() works / works with only event_id and adds other required columns
 
     Code
       print(output, width = Inf)

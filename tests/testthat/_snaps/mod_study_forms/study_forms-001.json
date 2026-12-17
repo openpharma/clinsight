@@ -5,8 +5,8 @@
         "data": [
           {
             "x": [
-              -2.8500000000000001,
-              59.850000000000001
+              -2.85,
+              59.85
             ],
             "y": [
               35,
@@ -16,7 +16,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -29,8 +29,8 @@
           },
           {
             "x": [
-              -2.8500000000000001,
-              59.850000000000001
+              -2.85,
+              59.85
             ],
             "y": [
               38.5,
@@ -40,7 +40,7 @@
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 1.8897637795275593,
+              "width": 1.88976377952756,
               "color": "rgba(127,127,127,1)",
               "dash": "dot"
             },
@@ -58,15 +58,15 @@
               57
             ],
             "y": [
-              36.700000000000003,
-              36.700000000000003,
+              36.7,
+              36.7,
               37
             ],
             "text": "",
             "type": "scatter",
             "mode": "lines",
             "line": {
-              "width": 3.7795275590551185,
+              "width": 3.77952755905512,
               "color": "rgba(0,0,0,1)",
               "dash": "solid"
             },
@@ -87,10 +87,10 @@
               "autocolorscale": false,
               "color": "rgba(26,150,65,1)",
               "opacity": 1,
-              "size": 15.118110236220474,
+              "size": 15.1181102362205,
               "symbol": "circle",
               "line": {
-                "width": 1.8897637795275593,
+                "width": 1.88976377952756,
                 "color": "rgba(0,0,0,1)"
               }
             },
@@ -109,8 +109,8 @@
               43
             ],
             "y": [
-              36.700000000000003,
-              36.700000000000003
+              36.7,
+              36.7
             ],
             "text": [
               "<b>NLD_06_755<\/b><br />2023-06-05<br />Screening (day 0)<br />Value: 36.7 °C<br />Limits: 35-38.5<br />within limits",
@@ -122,10 +122,10 @@
               "autocolorscale": false,
               "color": "rgba(26,150,65,1)",
               "opacity": 1,
-              "size": 7.559055118110237,
+              "size": 7.55905511811024,
               "symbol": "circle",
               "line": {
-                "width": 1.8897637795275593,
+                "width": 1.88976377952756,
                 "color": "rgba(0,0,0,1)"
               }
             },
@@ -141,17 +141,17 @@
         ],
         "layout": {
           "margin": {
-            "t": 50.258086796362392,
-            "r": 7.3059360730593621,
-            "b": 49.600552549787054,
-            "l": 37.260273972602747
+            "t": 37.9178082191781,
+            "r": 7.30593607305936,
+            "b": 37.2602739726027,
+            "l": 37.2602739726027
           },
           "plot_bgcolor": "rgba(255,255,255,1)",
           "paper_bgcolor": "rgba(255,255,255,1)",
           "font": {
             "color": "rgba(0,0,0,1)",
             "family": "",
-            "size": 14.611872146118724
+            "size": 14.6118721461187
           },
           "xaxis": {
             "domain": [
@@ -162,8 +162,8 @@
             "type": "linear",
             "autorange": false,
             "range": [
-              -2.8500000000000001,
-              59.850000000000001
+              -2.85,
+              59.85
             ],
             "tickmode": "array",
             "ticktext": [
@@ -185,13 +185,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.689497716894984
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -216,7 +216,7 @@
               "font": {
                 "color": "rgba(0,0,0,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -224,7 +224,7 @@
               "xanchor": "center",
               "yanchor": "top",
               "annotationType": "axis",
-              "yshift": -21.917808219178088
+              "yshift": -21.9178082191781
             },
             {
               "text": "value",
@@ -236,7 +236,7 @@
               "font": {
                 "color": "rgba(0,0,0,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -244,7 +244,7 @@
               "xanchor": "right",
               "yanchor": "center",
               "annotationType": "axis",
-              "xshift": -21.917808219178088
+              "xshift": -21.9178082191781
             },
             {
               "text": "Temperature",
@@ -256,7 +256,7 @@
               "font": {
                 "color": "rgba(26,26,26,1)",
                 "family": "",
-                "size": 14.611872146118724
+                "size": 14.6118721461187
               },
               "xref": "paper",
               "yref": "paper",
@@ -274,8 +274,8 @@
             "type": "linear",
             "autorange": false,
             "range": [
-              34.475000000000001,
-              38.850000000000001
+              34.475,
+              38.85
             ],
             "tickmode": "array",
             "ticktext": [
@@ -300,13 +300,13 @@
             "nticks": null,
             "ticks": "outside",
             "tickcolor": "rgba(51,51,51,1)",
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0.66417600664176002,
+            "ticklen": 3.65296803652968,
+            "tickwidth": 0.66417600664176,
             "showticklabels": true,
             "tickfont": {
               "color": "rgba(77,77,77,1)",
               "family": "",
-              "size": 11.68949771689498
+              "size": 11.689497716895
             },
             "tickangle": 0,
             "showline": false,
@@ -314,7 +314,7 @@
             "linewidth": 0,
             "showgrid": true,
             "gridcolor": "rgba(204,204,204,1)",
-            "gridwidth": 0.66417600664176002,
+            "gridwidth": 0.66417600664176,
             "zeroline": false,
             "anchor": "x",
             "title": "",
@@ -323,10 +323,10 @@
           "shapes": [
             {
               "type": "rect",
-              "fillcolor": "transparent",
+              "fillcolor": "rgba(255,255,255,1)",
               "line": {
                 "color": "rgba(51,51,51,1)",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
@@ -342,7 +342,7 @@
               "fillcolor": "transparent",
               "line": {
                 "color": "transparent",
-                "width": 0.66417600664176002,
+                "width": 0.66417600664176,
                 "linetype": "solid"
               },
               "yref": "paper",
@@ -351,7 +351,7 @@
               "x0": 0,
               "x1": 1,
               "y0": 0,
-              "y1": 26.301369863013704,
+              "y1": 26.3013698630137,
               "yanchor": 1,
               "ysizemode": "pixel"
             }
@@ -360,11 +360,11 @@
           "legend": {
             "bgcolor": "rgba(255,255,255,1)",
             "bordercolor": "transparent",
-            "borderwidth": 1.8897637795275593,
+            "borderwidth": 1.88976377952756,
             "font": {
               "color": "rgba(0,0,0,1)",
               "family": "",
-              "size": 11.689497716894984
+              "size": 11.689497716895
             }
           },
           "hovermode": "closest",
@@ -385,7 +385,7 @@
           "persistent": false,
           "dynamic": false,
           "selectize": false,
-          "opacityDim": 0.20000000000000001,
+          "opacityDim": 0.2,
           "selected": {
             "opacity": 1
           },
@@ -405,362 +405,7 @@
           "plotly_sunburstclick"
         ],
         "base_url": "https://plot.ly"
-      },
-      "evals": [
-
-      ],
-      "jsHooks": [
-
-      ],
-      "deps": [
-        {
-          "name": "setprototypeof",
-          "version": "0.1",
-          "src": {
-            "href": "setprototypeof-0.1"
-          },
-          "meta": null,
-          "script": "setprototypeof.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "typedarray",
-          "version": "0.1",
-          "src": {
-            "href": "typedarray-0.1"
-          },
-          "meta": null,
-          "script": "typedarray.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "jquery",
-          "version": "3.5.1",
-          "src": {
-            "href": "jquery-3.5.1"
-          },
-          "meta": null,
-          "script": "jquery.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "crosstalk",
-          "version": "1.2.1",
-          "src": {
-            "href": "crosstalk-1.2.1"
-          },
-          "meta": null,
-          "script": "js/crosstalk.min.js",
-          "stylesheet": "css/crosstalk.min.css",
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "plotly-htmlwidgets-css",
-          "version": "2.11.1",
-          "src": {
-            "href": "plotly-htmlwidgets-css-2.11.1"
-          },
-          "meta": null,
-          "script": null,
-          "stylesheet": "plotly-htmlwidgets.css",
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "plotly-main",
-          "version": "2.11.1",
-          "src": {
-            "href": "plotly-main-2.11.1"
-          },
-          "meta": null,
-          "script": "plotly-latest.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        }
-      ]
-    },
-    "test-review_form_tbl-table": {
-      "x": {
-        "style": "bootstrap5",
-        "filter": "none",
-        "vertical": false,
-        "extensions": [
-          "Buttons",
-          "Scroller",
-          "ColReorder"
-        ],
-        "container": "<table class=\"table table-striped table-hover row-border order-column display\">\n  <thead>\n    <tr>\n      <th><span class=\"cs-span-overflow\" title=\"Reviewed\">Reviewed<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"subject_id\">subject_id<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"event_name\">event_name<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"event_date\">event_date<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Systolic blood pressure\">Systolic blood pressure<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Diastolic blood pressure\">Diastolic blood pressure<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Pulse\">Pulse<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Resp\">Resp<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Temperature\">Temperature<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Weight change since screening\">Weight change since screening<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"BMI\">BMI<\/span><\/th>\n      <th><span class=\"cs-span-overflow\" title=\"Weight\">Weight<\/span><\/th>\n    <\/tr>\n  <\/thead>\n<\/table>",
-        "options": {
-          "scrollY": 400,
-          "scrollX": true,
-          "scroller": true,
-          "deferRender": true,
-          "scrollCollapse": true,
-          "colReorder": {
-            "enable": true,
-            "realtime": false,
-            "fixedColumnsLeft": 1
-          },
-          "columnDefs": [
-            {
-              "targets": 0,
-              "orderable": false,
-              "render": "checkboxRender"
-            },
-            {
-              "targets": 1,
-              "visible": false
-            },
-            {
-              "name": "row_review_status",
-              "targets": 0
-            },
-            {
-              "name": "subject_id",
-              "targets": 1
-            },
-            {
-              "name": "event_name",
-              "targets": 2
-            },
-            {
-              "name": "event_date",
-              "targets": 3
-            },
-            {
-              "name": "Systolic blood pressure",
-              "targets": 4
-            },
-            {
-              "name": "Diastolic blood pressure",
-              "targets": 5
-            },
-            {
-              "name": "Pulse",
-              "targets": 6
-            },
-            {
-              "name": "Resp",
-              "targets": 7
-            },
-            {
-              "name": "Temperature",
-              "targets": 8
-            },
-            {
-              "name": "Weight change since screening",
-              "targets": 9
-            },
-            {
-              "name": "BMI",
-              "targets": 10
-            },
-            {
-              "name": "Weight",
-              "targets": 11
-            }
-          ],
-          "rowCallback": "rowCallback",
-          "initComplete": "function() {\n$(this.api().table().container()).find('.header').html(\"Vital signs\")\n}",
-          "dom": "Bf<\"header h5\">ti",
-          "buttons": [
-            {
-              "extend": "excel",
-              "text": "<i class=\"fa-solid fa-download\"><\/i>",
-              "action": "hiddenDownloadHandlerTrigger"
-            }
-          ],
-          "order": [
-
-          ],
-          "autoWidth": false,
-          "orderClasses": false,
-          "ajax": {
-            "type": "POST",
-            "data": "function(d) {\nd.search.caseInsensitive = true;\nd.search.smart = true;\nd.escape = false;\nvar encodeAmp = function(x) { x.value = x.value.replace(/&/g, \"%26\"); }\nencodeAmp(d.search);\n$.each(d.columns, function(i, v) {encodeAmp(v.search);});\n}"
-          },
-          "serverSide": true,
-          "processing": true
-        },
-        "callback": "function(table) {\ncheckboxCallback(table);\n}",
-        "selection": {
-          "mode": "none",
-          "selected": null,
-          "target": "row",
-          "selectable": null
-        }
-      },
-      "evals": [
-        "options.columnDefs.0.render",
-        "options.rowCallback",
-        "options.initComplete",
-        "options.buttons.0.action",
-        "options.ajax.data",
-        "callback"
-      ],
-      "jsHooks": [
-
-      ],
-      "deps": [
-        {
-          "name": "jquery",
-          "version": "3.6.0",
-          "src": {
-            "href": "jquery-3.6.0"
-          },
-          "meta": null,
-          "script": "jquery-3.6.0.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "dt-core-bootstrap5",
-          "version": "1.13.6",
-          "src": {
-            "href": "dt-core-bootstrap5-1.13.6"
-          },
-          "meta": null,
-          "script": [
-            "js/jquery.dataTables.min.js",
-            "js/dataTables.bootstrap5.min.js"
-          ],
-          "stylesheet": "css/dataTables.bootstrap5.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "bootstrap",
-          "version": "5.3.1",
-          "src": {
-            "href": "bootstrap-5.3.1"
-          },
-          "meta": {
-            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no"
-          },
-          "script": "bootstrap.bundle.min.js",
-          "stylesheet": "bootstrap.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": true
-        },
-        {
-          "name": "bs3compat",
-          "version": "0.9.0",
-          "src": {
-            "href": "bs3compat-0.9.0"
-          },
-          "meta": null,
-          "script": [
-            "transition.js",
-            "tabs.js",
-            "bs3compat.js"
-          ],
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "jszip",
-          "version": "1.13.6",
-          "src": {
-            "href": "jszip-1.13.6"
-          },
-          "meta": null,
-          "script": "jszip.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "dt-ext-buttons-bootstrap5",
-          "version": "1.13.6",
-          "src": {
-            "href": "dt-ext-buttons-bootstrap5-1.13.6"
-          },
-          "meta": null,
-          "script": [
-            "js/dataTables.buttons.min.js",
-            "js/buttons.html5.min.js",
-            "js/buttons.colVis.min.js",
-            "js/buttons.print.min.js",
-            "js/buttons.bootstrap5.min.js"
-          ],
-          "stylesheet": "css/buttons.bootstrap5.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "dt-ext-scroller-bootstrap5",
-          "version": "1.13.6",
-          "src": {
-            "href": "dt-ext-scroller-bootstrap5-1.13.6"
-          },
-          "meta": null,
-          "script": [
-            "js/dataTables.scroller.min.js",
-            "js/scroller.bootstrap5.min.js"
-          ],
-          "stylesheet": "css/scroller.bootstrap5.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "dt-ext-colreorder-bootstrap5",
-          "version": "1.13.6",
-          "src": {
-            "href": "dt-ext-colreorder-bootstrap5-1.13.6"
-          },
-          "meta": null,
-          "script": [
-            "js/dataTables.colReorder.min.js",
-            "js/colReorder.bootstrap5.min.js"
-          ],
-          "stylesheet": "css/colReorder.bootstrap5.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "crosstalk",
-          "version": "1.2.1",
-          "src": {
-            "href": "crosstalk-1.2.1"
-          },
-          "meta": null,
-          "script": "js/crosstalk.min.js",
-          "stylesheet": "css/crosstalk.min.css",
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        }
-      ]
+      }
     }
   },
   "export": {
@@ -2306,74 +1951,74 @@
         "NLD"
       ],
       "value_scaled": [
-        0.4857142857142865,
-        0.4285714285714285,
-        0.3428571428571437,
-        0.4857142857142865,
-        0.3714285714285706,
-        0.2857142857142857,
-        0.5142857142857135,
-        0.5714285714285714,
-        0.4857142857142865,
-        0.5428571428571425,
-        0.2857142857142857,
-        0.4571428571428576,
-        0.3142857142857147,
-        0.5428571428571425,
-        0.2285714285714278,
-        0.4571428571428576,
-        0.4571428571428576,
-        0.6000000000000004,
-        0.5714285714285714,
-        0.2857142857142857,
-        0.6857142857142853,
-        0.4857142857142865,
-        0.3714285714285706,
-        0.3999999999999996,
-        0.5714285714285714,
-        0.4285714285714285,
-        1.085714285714285,
+        0.485714285714286,
+        0.428571428571428,
+        0.342857142857144,
+        0.485714285714286,
+        0.371428571428571,
+        0.285714285714286,
+        0.514285714285713,
+        0.571428571428571,
+        0.485714285714286,
+        0.542857142857142,
+        0.285714285714286,
+        0.457142857142858,
+        0.314285714285715,
+        0.542857142857142,
+        0.228571428571428,
+        0.457142857142858,
+        0.457142857142858,
+        0.6,
+        0.571428571428571,
+        0.285714285714286,
+        0.685714285714285,
+        0.485714285714286,
+        0.371428571428571,
+        0.4,
+        0.571428571428571,
+        0.428571428571428,
+        1.08571428571428,
         0.0857142857142849,
-        0.5142857142857135,
-        0.4571428571428576,
-        0.5428571428571425,
-        0.2285714285714278,
-        0.3428571428571437,
-        0.5142857142857135,
-        0.5714285714285714,
-        0.4571428571428576,
-        0.3142857142857147,
-        0.4285714285714285,
-        0.3714285714285706,
-        0.6857142857142853,
-        0.3999999999999996,
-        0.5428571428571425,
-        0.4571428571428576,
-        0.7999999999999992,
-        0.4571428571428576,
-        0.3999999999999996,
-        0.2571428571428567,
-        0.6000000000000004,
-        0.3999999999999996,
-        0.4285714285714285,
-        0.6285714285714293,
-        0.3142857142857147,
-        0.3999999999999996,
-        0.3142857142857147,
-        0.5428571428571425,
-        0.6285714285714293,
-        0.3142857142857147,
-        0.4857142857142865,
-        0.3428571428571437,
-        0.4857142857142865,
-        0.4857142857142865,
-        0.3428571428571437,
-        0.4857142857142865,
-        0.4857142857142865,
-        0.5714285714285714,
-        0.5714285714285714,
-        0.4571428571428576,
-        0.4571428571428576
+        0.514285714285713,
+        0.457142857142858,
+        0.542857142857142,
+        0.228571428571428,
+        0.342857142857144,
+        0.514285714285713,
+        0.571428571428571,
+        0.457142857142858,
+        0.314285714285715,
+        0.428571428571428,
+        0.371428571428571,
+        0.685714285714285,
+        0.4,
+        0.542857142857142,
+        0.457142857142858,
+        0.799999999999999,
+        0.457142857142858,
+        0.4,
+        0.257142857142857,
+        0.6,
+        0.4,
+        0.428571428571428,
+        0.628571428571429,
+        0.314285714285715,
+        0.4,
+        0.314285714285715,
+        0.542857142857142,
+        0.628571428571429,
+        0.314285714285715,
+        0.485714285714286,
+        0.342857142857144,
+        0.485714285714286,
+        0.485714285714286,
+        0.342857142857144,
+        0.485714285714286,
+        0.485714285714286,
+        0.571428571428571,
+        0.571428571428571,
+        0.457142857142858,
+        0.457142857142858
       ],
       "out_of_lim": [
         "0",
