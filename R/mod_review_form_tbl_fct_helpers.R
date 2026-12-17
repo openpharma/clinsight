@@ -135,9 +135,6 @@ add_limits_to_table <- function(
 #' adjusted after pivoting (see [create_table.adverse_events()]). This function
 #' should be phased out in the future.
 #'
-#' @param data 
-#' @inheritParams source
-#' 
 #' @noRd
 #' 
 adjust_ae_form_table <- function(
