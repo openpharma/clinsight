@@ -158,9 +158,9 @@
         },
         {
           "name": "bootstrap",
-          "version": "5.3.1",
+          "version": "5.3.8",
           "src": {
-            "href": "bootstrap-5.3.1"
+            "href": "bootstrap-5.3.8"
           },
           "meta": {
             "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no"
@@ -174,9 +174,9 @@
         },
         {
           "name": "bs3compat",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bs3compat-0.9.0"
+            "href": "bs3compat-0.12.0"
           },
           "meta": null,
           "script": [
@@ -225,9 +225,9 @@
         },
         {
           "name": "crosstalk",
-          "version": "1.2.1",
+          "version": "1.2.2",
           "src": {
-            "href": "crosstalk-1.2.1"
+            "href": "crosstalk-1.2.2"
           },
           "meta": null,
           "script": "js/crosstalk.min.js",
@@ -393,9 +393,9 @@
         },
         {
           "name": "bootstrap",
-          "version": "5.3.1",
+          "version": "5.3.8",
           "src": {
-            "href": "bootstrap-5.3.1"
+            "href": "bootstrap-5.3.8"
           },
           "meta": {
             "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no"
@@ -409,9 +409,9 @@
         },
         {
           "name": "bs3compat",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bs3compat-0.9.0"
+            "href": "bs3compat-0.12.0"
           },
           "meta": null,
           "script": [
@@ -494,9 +494,9 @@
         },
         {
           "name": "crosstalk",
-          "version": "1.2.1",
+          "version": "1.2.2",
           "src": {
-            "href": "crosstalk-1.2.1"
+            "href": "crosstalk-1.2.2"
           },
           "meta": null,
           "script": "js/crosstalk.min.js",
@@ -529,9 +529,9 @@
         },
         {
           "name": "htmltools-fill",
-          "version": "0.5.8.1",
+          "version": "0.5.9",
           "src": {
-            "href": "htmltools-fill-0.5.8.1"
+            "href": "htmltools-fill-0.5.9"
           },
           "meta": null,
           "script": null,
@@ -542,9 +542,9 @@
         },
         {
           "name": "bslib-component-js",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-component-js-0.9.0"
+            "href": "bslib-component-js-0.12.0"
           },
           "meta": null,
           "script": [
@@ -563,9 +563,9 @@
         },
         {
           "name": "bslib-component-css",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-component-css-0.9.0"
+            "href": "bslib-component-css-0.12.0"
           },
           "meta": null,
           "script": null,
@@ -577,9 +577,9 @@
         },
         {
           "name": "bslib-tag-require",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-tag-require-0.9.0"
+            "href": "bslib-tag-require-0.12.0"
           },
           "meta": null,
           "script": "tag-require.js",
@@ -842,7 +842,7 @@
       ]
     },
     "main_sidebar_1-clinsight_version": "_dev_version_",
-    "main_sidebar_1-navigate_forms_1-form_name": "<center><b>Adverse events<\/b><\/center>",
+    "main_sidebar_1-navigate_forms_1-form_name": "<b>Adverse events<\/b>",
     "main_sidebar_1-review_forms_1-progress_bar": {
       "completed": 0,
       "unmarking": 0,
@@ -879,9 +879,9 @@
         },
         {
           "name": "htmltools-fill",
-          "version": "0.5.8.1",
+          "version": "0.5.9",
           "src": {
-            "href": "htmltools-fill-0.5.8.1"
+            "href": "htmltools-fill-0.5.9"
           },
           "meta": null,
           "script": null,
@@ -892,9 +892,9 @@
         },
         {
           "name": "bslib-component-js",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-component-js-0.9.0"
+            "href": "bslib-component-js-0.12.0"
           },
           "meta": null,
           "script": [
@@ -913,9 +913,9 @@
         },
         {
           "name": "bslib-component-css",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-component-css-0.9.0"
+            "href": "bslib-component-css-0.12.0"
           },
           "meta": null,
           "script": null,
@@ -927,9 +927,9 @@
         },
         {
           "name": "bslib-tag-require",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bslib-tag-require-0.9.0"
+            "href": "bslib-tag-require-0.12.0"
           },
           "meta": null,
           "script": "tag-require.js",
@@ -1061,9 +1061,9 @@
         },
         {
           "name": "bootstrap",
-          "version": "5.3.1",
+          "version": "5.3.8",
           "src": {
-            "href": "bootstrap-5.3.1"
+            "href": "bootstrap-5.3.8"
           },
           "meta": {
             "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no"
@@ -1077,9 +1077,9 @@
         },
         {
           "name": "bs3compat",
-          "version": "0.9.0",
+          "version": "0.12.0",
           "src": {
-            "href": "bs3compat-0.9.0"
+            "href": "bs3compat-0.12.0"
           },
           "meta": null,
           "script": [
@@ -1128,9 +1128,9 @@
         },
         {
           "name": "crosstalk",
-          "version": "1.2.1",
+          "version": "1.2.2",
           "src": {
-            "href": "crosstalk-1.2.1"
+            "href": "crosstalk-1.2.2"
           },
           "meta": null,
           "script": "js/crosstalk.min.js",

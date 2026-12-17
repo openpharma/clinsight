@@ -99,5 +99,5 @@ get_ggplot_layer_names <- function(fig){
       unlist()
     lrs[grepl("^geom_",  lrs)]
   }) |> 
-    unlist()
+    unlist(use.names = FALSE)
 }
