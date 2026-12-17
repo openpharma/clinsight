@@ -13,7 +13,6 @@
 <url><loc>https://openpharma.github.io/clinsight/dev/news/index.html</loc></url>
 <url><loc>https://openpharma.github.io/clinsight/dev/reference/add_events_to_data.html</loc></url>
 <url><loc>https://openpharma.github.io/clinsight/dev/reference/add_missing_columns.html</loc></url>
-<url><loc>https://openpharma.github.io/clinsight/dev/reference/add_text_label.html</loc></url>
 <url><loc>https://openpharma.github.io/clinsight/dev/reference/add_timevars_to_data.html</loc></url>
 <url><loc>https://openpharma.github.io/clinsight/dev/reference/adjust_colnames.html</loc></url>
 <url><loc>https://openpharma.github.io/clinsight/dev/reference/app_server.html</loc></url>
@@ -141,6 +140,7 @@
 <url><loc>https://openpharma.github.io/clinsight/dev/reference/run_app.html</loc></url>
 <url><loc>https://openpharma.github.io/clinsight/dev/reference/select_report_data.html</loc></url>
 <url><loc>https://openpharma.github.io/clinsight/dev/reference/simplify_string.html</loc></url>
+<url><loc>https://openpharma.github.io/clinsight/dev/reference/snapshot_drop_keys.html</loc></url>
 <url><loc>https://openpharma.github.io/clinsight/dev/reference/summarize_review_data.html</loc></url>
 <url><loc>https://openpharma.github.io/clinsight/dev/reference/test_clinsight.html</loc></url>
 <url><loc>https://openpharma.github.io/clinsight/dev/reference/time_stamp.html</loc></url>

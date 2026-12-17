@@ -1,0 +1,26 @@
+# Clean event metadata
+
+Internal function to verify and clean event data.
+
+## Usage
+
+``` r
+clean_event_metadata(data, event_id_cols = c("event_id", "event_id_pattern"))
+```
+
+## Arguments
+
+- data:
+
+  A data frame with event data.
+
+- event_id_cols:
+
+  A character vector with the event_id columns.
+
+## Value
+
+A data frame with the columns: event_id, event_id_pattern,
+event_name_custom, event_label_custom, is_regular_visit,
+is_baseline_event, generate_labels, meta_event_order, add_visit_number,
+add_event_repeat_number.
