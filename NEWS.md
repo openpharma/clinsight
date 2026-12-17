@@ -1,5 +1,9 @@
 # clinsight (development version)
 
+## Changed
+
+- Figures in study forms are taller. A single figure is now 425 pixels high. With more items, the height is 200 pixels plus 150 pixels for each row of two figures (#273).
+
 # clinsight 0.4.0
 
 ## Changed
