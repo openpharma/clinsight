@@ -69,7 +69,7 @@ can be converted to `ClinSight`-compatible input data.
 ``` r
 
 raw_data <- get_raw_csv_data(system.file("raw_data", package = "clinsight"))
-#> Adding synch time ' 2026-12-17 15:04:22 UTC ' as the attribute 'synch_time' to the data set.
+#> Adding synch time ' 2026-12-17 20:55:49 UTC ' as the attribute 'synch_time' to the data set.
 head(raw_data)
 #> # A tibble: 6 × 13
 #>   SiteCode SubjectId  EventSeq EventId EventName EventDate FormId SubjectFormSeq
