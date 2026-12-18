@@ -18,7 +18,7 @@ vignette was rendered) is shown below and will be discussed in detail.
 
     default:
       golem_name: clinsight
-      golem_version: 0.4.0
+      golem_version: 0.4.0.9001
       app_prod: no
       user_identification: test_user
       study_data: !expr clinsight::clinsightful_data

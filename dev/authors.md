@@ -17,12 +17,12 @@ Source:
 [`DESCRIPTION`](https://github.com/openpharma/clinsight/blob/dev/DESCRIPTION)
 
 Samson L, Clark A, Thompson J (2026). *clinsight: ClinSight*. R package
-version 0.4.0.9000, <https://github.com/openpharma/clinsight>.
+version 0.4.0.9001, <https://github.com/openpharma/clinsight>.
 
     @Manual{,
       title = {clinsight: ClinSight},
       author = {Leonard Daniël Samson and Aaron Clark and Jeff Thompson},
       year = {2026},
-      note = {R package version 0.4.0.9000},
+      note = {R package version 0.4.0.9001},
       url = {https://github.com/openpharma/clinsight},
     }
