@@ -9,6 +9,7 @@
 
 - Missing values in tables are now shown as missing when laboratory limits are shown, instead of as `NA (lower-upper)`.
 - The save confirmation in form-level review now shows the correct status when all rows were marked as reviewed one by one, instead of with the form checkbox.
+- Database connections now wait up to 5 seconds for a lock instead of failing immediately with 'database is locked' when multiple users save at the same time.
 
 # clinsight 0.4.0
 

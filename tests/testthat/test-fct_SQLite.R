@@ -97,6 +97,24 @@ describe(
 
 
 describe(
+  "SQLite connections wait for locks instead of failing immediately", {
+    it("get_db_connection() sets a busy timeout", {
+      temp_path <- withr::local_tempfile(fileext = ".sqlite")
+      con <- get_db_connection(temp_path)
+      expect_equal(DBI::dbGetQuery(con, "PRAGMA busy_timeout")$timeout, 5000)
+    })
+    it("db_temp_connect() sets a busy timeout", {
+      temp_path <- withr::local_tempfile(fileext = ".sqlite")
+      timeout <- db_temp_connect(
+        temp_path, 
+        DBI::dbGetQuery(con, "PRAGMA busy_timeout")$timeout
+      )
+      expect_equal(timeout, 5000)
+    })
+  }
+)
+
+describe(
   "db_update(). Feature 2 | Update user data database.", 
   {
     comvars = c("key_col1", "item_group")

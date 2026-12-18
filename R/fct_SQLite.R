@@ -17,10 +17,12 @@ get_db_connection <- function(
     drv = RSQLite::SQLite(),
     envir = parent.frame()
 ){
-  withr::local_db_connection(
+  con <- withr::local_db_connection(
     DBI::dbConnect(RSQLite::SQLite(), path), 
     .local_envir =  envir
   )
+  set_busy_timeout(con)
+  con
 }
 
 #' Connect temporarily to a database.
@@ -40,9 +42,28 @@ get_db_connection <- function(
 #'  
 db_temp_connect <- function(db_path, code, drv = RSQLite::SQLite()){
   withr::with_db_connection(
-    con = list(con = DBI::dbConnect(drv, db_path)), 
+    con = list(con = set_busy_timeout(DBI::dbConnect(drv, db_path))), 
     code = code 
   )
+}
+
+#' Set SQLite busy timeout
+#'
+#' By default, SQLite returns a 'database is locked' error immediately when
+#' another connection holds a write lock. This lets a connection wait for the
+#' lock to be released instead, which matters when multiple users save reviews
+#' at the same time. Only applied to SQLite connections.
+#'
+#' @param con A DBI connection.
+#' @param timeout_ms Maximum time to wait for a lock, in milliseconds.
+#'
+#' @return The connection, invisibly.
+#' @noRd
+set_busy_timeout <- function(con, timeout_ms = 5000){
+  if (inherits(con, "SQLiteConnection")) {
+    DBI::dbExecute(con, sprintf("PRAGMA busy_timeout = %d", as.integer(timeout_ms)))
+  }
+  invisible(con)
 }
 
 #' Create app database
