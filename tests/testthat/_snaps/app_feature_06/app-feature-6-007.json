@@ -36,7 +36,7 @@
   },
   "output": {
     "form_level_review": true,
-    "main_sidebar_1-navigate_forms_1-form_name": "<center>Vital signs<\/center>",
+    "main_sidebar_1-navigate_forms_1-form_name": "Vital signs",
     "main_sidebar_1-review_forms_1-progress_bar": {
       "completed": 470,
       "unmarking": 0,

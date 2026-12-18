@@ -81,6 +81,27 @@ describe(
             expect_true(inherits(output[["figure"]], "json"))
           })
         })
+    it(
+      "Scenario 2 - Figure height. Given subject id NLD_05_561, 
+          I expect that the figure is 425 pixels high if one item is selected, 
+          and that, with more items selected, the height is 200 pixels plus 
+          150 pixels for each row of two figures", 
+      {
+        testServer(mod_study_forms_server, args = testargs, {
+          session$userData$review_type <- reactiveVal("subject")
+          get_fig_height <- function(filter){
+            session$setInputs(filter = filter)
+            # figure data is debounced:
+            session$elapse(1000)
+            jsonlite::fromJSON(output[["figure"]])$x$layout$height
+          }
+          expect_equal(get_fig_height("pulse"), 425)
+          expect_equal(get_fig_height(c("pulse", "bmi")), 350)
+          # three figures are shown in two rows:
+          expect_equal(get_fig_height(c("pulse", "bmi", "temperature")), 500)
+        })
+      }
+    )
 
     it(
       "Scenario 3 - Table data without 'show_all'. Given subject id NLD_05_561,
@@ -215,13 +236,24 @@ describe(
           "test-fig_data", 
           "test-review_form_tbl-table_data"
         )
-        app$expect_values(output = TRUE, export = export_names)
+        app$expect_values(
+          output = TRUE, 
+          export = export_names, 
+          transform = snapshot_drop_keys()
+        )
         df <- app$get_value(export = "test-fig_data")
         expect_equal(as.character(unique(df$item_name)), "Temperature")
         expect_equal(with(df, reviewed[subject_id == "NLD_06_755"]), c("Yes", "Yes", "No"))
+        # A single figure has a fixed height:
+        fig_json <- jsonlite::fromJSON(app$get_value(output = "test-figure"))
+        expect_equal(fig_json$x$layout$height, 425)
         app$set_inputs("test-switch_view" = "table")
         app$wait_for_idle()
-        app$expect_values(output = TRUE, export = export_names)
+        app$expect_values(
+          output = TRUE, 
+          export = export_names,
+          transform = snapshot_drop_keys()
+        )
       }
     )
     
@@ -307,7 +339,8 @@ describe(
         ## Snap 001
         app$expect_values(
           input = c("test-show_all_participants", "test-show_all_hover_labels"), 
-          output = TRUE
+          output = TRUE,
+          transform = snapshot_drop_keys()
         )
         
         app$set_inputs("test-show_all_hover_labels" = TRUE)
@@ -321,7 +354,8 @@ describe(
         expect_true(all(grepl("DEU_02_866|NLD_06_893|BEL_04_133", hover_labels)))
         
         app$expect_values(
-          input = c("test-show_all_participants", "test-show_all_hover_labels")
+          input = c("test-show_all_participants", "test-show_all_hover_labels"),
+          transform = snapshot_drop_keys()
         )
         #############
         ####### Verify transformation button:
@@ -334,7 +368,8 @@ describe(
         ## Snap 003
         app$expect_values(
           input = c("test-show_all_participants", "test-show_all_hover_labels", "test-transformation_graph"), 
-          output = "test-figure"
+          output = "test-figure",
+          transform = snapshot_drop_keys()
         )
       }
     )

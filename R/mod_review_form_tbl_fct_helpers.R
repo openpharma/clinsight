@@ -119,12 +119,18 @@ add_limits_to_table <- function(
   }
   data |> 
     dplyr::mutate(
-      "{value_column}" := paste0(
-        .data[[value_column]], " (",
-        ifelse(is.na(.data[[lower_lim_column]]), "?", .data[[lower_lim_column]]), 
-        "-", 
-        ifelse(is.na(.data[[upper_lim_column]]), "?", .data[[upper_lim_column]]), 
-        ")"
+      # Missing values stay missing, so that they are shown as 'missing' in the 
+      # table instead of as "NA (lower-upper)".
+      "{value_column}" := ifelse(
+        is.na(.data[[value_column]]), 
+        NA_character_,
+        paste0(
+          .data[[value_column]], " (",
+          ifelse(is.na(.data[[lower_lim_column]]), "?", .data[[lower_lim_column]]), 
+          "-", 
+          ifelse(is.na(.data[[upper_lim_column]]), "?", .data[[upper_lim_column]]), 
+          ")"
+        )
       )
     )
 }
@@ -135,9 +141,6 @@ add_limits_to_table <- function(
 #' adjusted after pivoting (see [create_table.adverse_events()]). This function
 #' should be phased out in the future.
 #'
-#' @param data 
-#' @inheritParams source
-#' 
 #' @noRd
 #' 
 adjust_ae_form_table <- function(

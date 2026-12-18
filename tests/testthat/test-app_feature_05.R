@@ -41,7 +41,7 @@ describe(
         output_names <- names(app$get_values(output = TRUE)$output) |> 
           vector_select(exclude = c("visit_figure", "start_page_1-overview_table"))
         ## snapshot 001:
-        app$expect_values(output = output_names)
+        app$expect_values(output = output_names, transform = snapshot_drop_keys())
         # Check that overall review state is partial
         expect_false(app$get_value(input = 'main_sidebar_1-review_forms_1-form_reviewed'))
         expect_true(app$get_js('$("#main_sidebar_1-review_forms_1-form_reviewed").prop("indeterminate")'))
@@ -84,7 +84,7 @@ describe(
         output_names <- names(app$get_values(output = TRUE)$output) |> 
           vector_select(exclude = c("visit_figure", "start_page_1-overview_table"))
         ## snapshot 002:
-        app$expect_values(output = output_names)
+        app$expect_values(output = output_names, transform = snapshot_drop_keys())
         
         expect_true(app$get_js('$("#main_sidebar_1-review_forms_1-form_reviewed").prop("indeterminate")'))
         
@@ -125,13 +125,13 @@ describe(
         expect_equal(app$get_js(sprintf(count_med_checkboxes, ":not(:checked)")), 89)
 
         #Only 7 medications of BEL_08_45 should have enabled checkboxes
-        expect_equal(app$get_js(sprintf(count_med_checkboxes, ":is(:disabled)")), 83)
+        expect_equal(app$get_js(sprintf(count_med_checkboxes, ":disabled")), 83)
         expect_equal(app$get_js(sprintf(count_med_checkboxes, ":not(:disabled)")), 7)
         
         output_names <- names(app$get_values(output = TRUE)$output) |> 
           vector_select(exclude = c("visit_figure", "start_page_1-overview_table"))
         ## snapshot 003:
-        app$expect_values(output = output_names)
+        app$expect_values(output = output_names, transform = snapshot_drop_keys())
         
         app$run_js('$("#cf_medication-show_all_data").click()')
         app$wait_for_idle(800)
@@ -177,7 +177,7 @@ describe(
           )
         )
         ## snapshot 004:
-        app$expect_values(input = input_names, output = output_names)
+        app$expect_values(input = input_names, output = output_names, transform = snapshot_drop_keys())
         # somehow app$click doesn't register here, therefore using run_js:
         app$run_js('$("#main_sidebar_1-review_forms_1-form_reviewed").click()')
         app$wait_for_idle()
@@ -186,7 +186,7 @@ describe(
         app$click("main_sidebar_1-review_forms_1-save_review")
         app$wait_for_idle(800)
         ## snapshot 005:
-        app$expect_values(input = input_names, output = output_names)
+        app$expect_values(input = input_names, output = output_names, transform = snapshot_drop_keys())
         # Again, no checkboxes should be checked:
         expect_equal(app$get_js(sprintf(count_med_checkboxes, ":checked")), 0)
         expect_false(app$get_js('$("#main_sidebar_1-review_forms_1-form_reviewed").prop("indeterminate")'))

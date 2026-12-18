@@ -801,6 +801,37 @@ custom_config_path <- function(
   }
 }
 
+#' Get the default state of a timeline switch
+#'
+#' Reads the default state of the timeline switch from the config
+#' (`show_timeline_common_forms` or `show_timeline_study_forms`). Falls back to
+#' showing the timeline for common forms and hiding it for study forms if the
+#' config value is not set.
+#'
+#' @param form_type Character, either `"common_forms"` or `"study_forms"`.
+#' @param ... Other arguments passed to `get_golem_config()`.
+#'
+#' @return A logical of length one.
+#' @noRd
+get_timeline_default <- function(
+    form_type = c("common_forms", "study_forms"), 
+    ...
+){
+  form_type <- match.arg(form_type)
+  config_name <- paste0("show_timeline_", form_type)
+  fallback <- form_type == "common_forms"
+  value <- get_golem_config(config_name, ...)
+  if (is.null(value)) return(fallback)
+  if (!is.logical(value) || length(value) != 1 || is.na(value)) {
+    warning(
+      "Config value '", config_name, "' should be TRUE or FALSE. ", 
+      "Using the default (", fallback, ") instead."
+    )
+    return(fallback)
+  }
+  value
+}
+
 dblclick_to_form <- function(bttn_ns, button_id = "go_to_form") {
   stopifnot(is.character(bttn_ns), is.character(button_id %||% ""))
   DT::JS(
@@ -858,5 +889,39 @@ split_review_data <- function(db_path, forms) {
     split(all_review_data, all_review_data$item_group)
   } else {
     split(all_review_data, factor(all_review_data$item_group, forms))
+  }
+}
+
+
+#' Create a snapshot transform that removes JSON keys
+#'
+#' @param keys Character vector of key names to remove at any nesting level.
+#' @return A function(lines) -> lines, usable as `transform` in
+#'   `app$expect_values()`.
+#'   
+#' @keywords internal   
+snapshot_drop_keys <- function(
+    keys = c("deps", "evals", "jsHooks")
+    ) {
+  strip <- function(x) {
+    if (!is.list(x)) return(x)
+    # Only filter named lists (JSON objects); unnamed lists are arrays
+    if (!is.null(names(x))) x <- x[!names(x) %in% keys]
+    lapply(x, strip)
+  }
+  
+  function(lines) {
+    json <- jsonlite::fromJSON(
+      paste(lines, collapse = "\n"),
+      simplifyVector = FALSE
+    )
+    out <- jsonlite::toJSON(
+      strip(json),
+      auto_unbox = TRUE,
+      pretty = TRUE,
+      null = "null",
+      digits = NA
+    )
+    strsplit(as.character(out), "\n", fixed = TRUE)[[1]]
   }
 }

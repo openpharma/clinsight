@@ -1,4 +1,4 @@
-# collapse_column_vals() can collapse values in a column in a data frame into a string with a given separator, for example a comma. The values to collapse are all the values in a group (defined by the grouping columns). Values excluded from the collapse can also be defined.: produces the expected snapshot
+# collapse_column_vals() can collapse values in a column in a data frame into a string with a given separator, for example a comma. The values to collapse are all the values in a group (defined by the grouping columns). Values excluded from the collapse can also be defined. / produces the expected snapshot
 
     Code
       collapse_column_vals(df, column = "colname", exclude = "excluded", group_by = "site")
