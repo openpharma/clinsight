@@ -1,6 +1,6 @@
 default:
   golem_name: clinsight
-  golem_version: 0.4.0
+  golem_version: 0.4.0.9001
   app_prod: no
   user_identification: test_user
   study_data: !expr clinsight::clinsightful_data
@@ -14,6 +14,8 @@ default:
   allow_to_query: [admin, medical_monitor]
   allow_listing_download: TRUE
   allow_query_inputs: TRUE
+  show_timeline_common_forms: TRUE
+  show_timeline_study_forms: FALSE
   study_logo: assets/study_logo.png
 dev:
   golem_wd: !expr golem::pkg_path()

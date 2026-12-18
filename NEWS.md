@@ -1,7 +1,13 @@
 # clinsight (development version)
 
+## Changed
+
+- The default state of the timeline switches can now be set in the config with `show_timeline_common_forms` and `show_timeline_study_forms` (#274). The defaults are unchanged: the timeline is shown for common forms and hidden for study forms.
+- Figures in study forms are taller. A single figure is now 425 pixels high. With more items, the height is 200 pixels plus 150 pixels for each row of two figures (#273).
+
 ## Bug fixes
 
+- Missing values in tables are now shown as missing when laboratory limits are shown, instead of as `NA (lower-upper)`.
 - Database connections now wait up to 5 seconds for a lock instead of failing immediately with 'database is locked' when multiple users save at the same time.
 
 # clinsight 0.4.0

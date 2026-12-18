@@ -131,9 +131,7 @@
               "action": "hiddenDownloadHandlerTrigger"
             }
           ],
-          "order": [
-
-          ],
+          "order": [],
           "autoWidth": false,
           "orderClasses": false,
           "ajax": {
@@ -150,166 +148,9 @@
           "target": "row",
           "selectable": null
         }
-      },
-      "evals": [
-        "options.columnDefs.0.render",
-        "options.rowCallback",
-        "options.initComplete",
-        "options.buttons.0.action",
-        "options.ajax.data",
-        "callback"
-      ],
-      "jsHooks": [
-
-      ],
-      "deps": [
-        {
-          "name": "jquery",
-          "version": "3.6.0",
-          "src": {
-            "href": "jquery-3.6.0"
-          },
-          "meta": null,
-          "script": "jquery-3.6.0.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "dt-core-bootstrap5",
-          "version": "1.13.6",
-          "src": {
-            "href": "dt-core-bootstrap5-1.13.6"
-          },
-          "meta": null,
-          "script": [
-            "js/jquery.dataTables.min.js",
-            "js/dataTables.bootstrap5.min.js"
-          ],
-          "stylesheet": "css/dataTables.bootstrap5.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "bootstrap",
-          "version": "5.3.1",
-          "src": {
-            "href": "bootstrap-5.3.1"
-          },
-          "meta": {
-            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no"
-          },
-          "script": "bootstrap.bundle.min.js",
-          "stylesheet": "bootstrap.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": true
-        },
-        {
-          "name": "bs3compat",
-          "version": "0.9.0",
-          "src": {
-            "href": "bs3compat-0.9.0"
-          },
-          "meta": null,
-          "script": [
-            "transition.js",
-            "tabs.js",
-            "bs3compat.js"
-          ],
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "jszip",
-          "version": "1.13.6",
-          "src": {
-            "href": "jszip-1.13.6"
-          },
-          "meta": null,
-          "script": "jszip.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "dt-ext-buttons-bootstrap5",
-          "version": "1.13.6",
-          "src": {
-            "href": "dt-ext-buttons-bootstrap5-1.13.6"
-          },
-          "meta": null,
-          "script": [
-            "js/dataTables.buttons.min.js",
-            "js/buttons.html5.min.js",
-            "js/buttons.colVis.min.js",
-            "js/buttons.print.min.js",
-            "js/buttons.bootstrap5.min.js"
-          ],
-          "stylesheet": "css/buttons.bootstrap5.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "dt-ext-scroller-bootstrap5",
-          "version": "1.13.6",
-          "src": {
-            "href": "dt-ext-scroller-bootstrap5-1.13.6"
-          },
-          "meta": null,
-          "script": [
-            "js/dataTables.scroller.min.js",
-            "js/scroller.bootstrap5.min.js"
-          ],
-          "stylesheet": "css/scroller.bootstrap5.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "dt-ext-colreorder-bootstrap5",
-          "version": "1.13.6",
-          "src": {
-            "href": "dt-ext-colreorder-bootstrap5-1.13.6"
-          },
-          "meta": null,
-          "script": [
-            "js/dataTables.colReorder.min.js",
-            "js/colReorder.bootstrap5.min.js"
-          ],
-          "stylesheet": "css/colReorder.bootstrap5.min.css",
-          "head": null,
-          "attachment": null,
-          "package": null,
-          "all_files": false
-        },
-        {
-          "name": "crosstalk",
-          "version": "1.2.1",
-          "src": {
-            "href": "crosstalk-1.2.1"
-          },
-          "meta": null,
-          "script": "js/crosstalk.min.js",
-          "stylesheet": "css/crosstalk.min.css",
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        }
-      ]
+      }
     },
-    "main_sidebar_1-navigate_forms_1-form_name": "<center><b>Medication<\/b><\/center>",
+    "main_sidebar_1-navigate_forms_1-form_name": "<b>Medication<\/b>",
     "main_sidebar_1-review_forms_1-progress_bar": {
       "completed": 10,
       "unmarking": 0,

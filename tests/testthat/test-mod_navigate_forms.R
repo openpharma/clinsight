@@ -48,7 +48,7 @@ describe(
        (which contains all form names of the forms with new/updated data)", {
          testServer(mod_navigate_forms_server, args = testargs, {
            ns <- session$ns 
-           expect_equal(output[["form_name"]], "<center><b>Adverse events</b></center>")
+           expect_equal(output[["form_name"]], "<b>Adverse events</b>")
          })
        })
     
@@ -58,7 +58,7 @@ describe(
            ns <- session$ns 
            navinfo$active_form <- "Vital signs"
            session$flushReact()
-           expect_equal(output[["form_name"]], "<center>Vital signs</center>")
+           expect_equal(output[["form_name"]], "Vital signs")
          })
        })
     
