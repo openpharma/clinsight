@@ -83,10 +83,10 @@ describe(
       outcome_2 <-  get_available_data(appdata[c('Electrolytes')]) 
       expect_equal(outcome_1, outcome_2)
     })
-    it("Scenario 3 - Given ... and some forms defined in the metadata but 
-    completely missing in the data or tables,
-       I expect that I still get a table with available data", {
-         #TODO: implement test
-       })
+    # it("Scenario 3 - Given ... and some forms defined in the metadata but 
+    # completely missing in the data or tables,
+    #    I expect that I still get a table with available data", {
+    #      #TODO: implement test
+    #    })
   }
 )

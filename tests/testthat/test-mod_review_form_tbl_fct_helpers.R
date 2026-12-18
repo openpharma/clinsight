@@ -224,3 +224,22 @@ describe("adjust_ae_form_table() works as expected", {
     expect_equal(names(output)[order(names(output))], SAE_cols[order(SAE_cols)])
   })
 })
+
+describe("add_limits_to_table() works", {
+  df <- data.frame(
+    item_value = c(5, NA, 7),
+    lower_lim = c(1, 0, NA),
+    upper_lim = c(10, 2.1, NA)
+  )
+  it("returns the data unchanged if add_limits is FALSE", {
+    expect_equal(add_limits_to_table(df, add_limits = FALSE), df)
+  })
+  it("adds limits to values, using '?' for unknown limits", {
+    out <- add_limits_to_table(df, add_limits = TRUE)
+    expect_equal(out$item_value[c(1, 3)], c("5 (1-10)", "7 (?-?)"))
+  })
+  it("keeps missing values missing instead of showing 'NA (lower-upper)'", {
+    out <- add_limits_to_table(df, add_limits = TRUE)
+    expect_true(is.na(out$item_value[2]))
+  })
+})

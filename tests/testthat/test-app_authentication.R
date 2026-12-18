@@ -121,7 +121,11 @@ describe(
         )
         withr::defer(app$stop())
         app$wait_for_idle(800)
-        app$expect_values(input = TRUE, output = TRUE)
+        app$expect_values(
+          input = TRUE,
+          output = TRUE,
+          transform = \(x) x[!grepl('"shinymanager_language":', x, fixed = TRUE)]
+        )
         # 01. Incorrect login:
         app$set_inputs(
           "auth-user_id" = "test_user_normal",

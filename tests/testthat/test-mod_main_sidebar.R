@@ -197,7 +197,7 @@ describe(
         withr::local_options("golem.app.prod" = TRUE)
         actual_version <- paste0(
           "V",
-          golem::pkg_version(path = dirname(app_sys("DESCRIPTION")))
+          pkg_version(dirname(app_sys("DESCRIPTION")))
         )
         testServer(mod_main_sidebar_server, args = testargs, {
           ns <- session$ns
@@ -232,7 +232,7 @@ describe(
         # Fix the path argument of pkg_version() for use in testing environment:
         local_mocked_bindings(
           pkg_version = \(...){
-            suppressWarnings(golem::pkg_version(path = "incorrect_path"))
+            suppressWarnings(golem::pkg_version("incorrect_path"))
           }
         )
         testServer(mod_main_sidebar_server, args = testargs, {
