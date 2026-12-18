@@ -55,6 +55,7 @@
 <div class="section level3">
 <h3 id="bug-fixes-development-version">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-development-version"></a></h3>
 <ul><li>Missing values in tables are now shown as missing when laboratory limits are shown, instead of as <code>NA (lower-upper)</code>.</li>
+<li>Database connections now wait up to 5 seconds for a lock instead of failing immediately with ‘database is locked’ when multiple users save at the same time.</li>
 </ul></div>
 </div>
     <div class="section level2">
