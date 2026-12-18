@@ -4,6 +4,12 @@
 
 ### Changed
 
+- The default state of the timeline switches can now be set in the
+  config with `show_timeline_common_forms` and
+  `show_timeline_study_forms`
+  ([\#274](https://github.com/openpharma/clinsight/issues/274)). The
+  defaults are unchanged: the timeline is shown for common forms and
+  hidden for study forms.
 - Figures in study forms are taller. A single figure is now 425 pixels
   high. With more items, the height is 200 pixels plus 150 pixels for
   each row of two figures

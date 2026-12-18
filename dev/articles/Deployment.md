@@ -32,6 +32,8 @@ vignette was rendered) is shown below and will be discussed in detail.
       allow_to_query: [admin, medical_monitor]
       allow_listing_download: TRUE
       allow_query_inputs: TRUE
+      show_timeline_common_forms: TRUE
+      show_timeline_study_forms: FALSE
       study_logo: assets/study_logo.png
     dev:
       golem_wd: !expr golem::pkg_path()
@@ -103,6 +105,12 @@ file for `clinsight`:
   `allow_query_inputs` is `TRUE`. Note that every user with a valid name
   and role can respond to a query, regardless of their role being listed
   here.
+- `show_timeline_common_forms`: Logical, `TRUE` (default) to show the
+  timeline above the common forms (such as adverse events) when the app
+  starts. Users can still switch it on or off in the app.
+- `show_timeline_study_forms`: Logical, `TRUE` to show the timeline
+  above the study forms (such as vital signs) when the app starts.
+  Defaults to `FALSE`.
 
 ### Setting configurations
 

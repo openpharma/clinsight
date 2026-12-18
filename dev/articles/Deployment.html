@@ -104,6 +104,8 @@ will be discussed in detail.</p>
   allow_to_query: [admin, medical_monitor]
   allow_listing_download: TRUE
   allow_query_inputs: TRUE
+  show_timeline_common_forms: TRUE
+  show_timeline_study_forms: FALSE
   study_logo: assets/study_logo.png
 dev:
   golem_wd: !expr golem::pkg_path()
@@ -189,6 +191,15 @@ submit and track queries within the application’s database.</li>
 query. Only effective if <code>allow_query_inputs</code> is
 <code>TRUE</code>. Note that every user with a valid name and role can
 respond to a query, regardless of their role being listed here.</li>
+<li>
+<code>show_timeline_common_forms</code>: Logical, <code>TRUE</code>
+(default) to show the timeline above the common forms (such as adverse
+events) when the app starts. Users can still switch it on or off in the
+app.</li>
+<li>
+<code>show_timeline_study_forms</code>: Logical, <code>TRUE</code>
+to show the timeline above the study forms (such as vital signs) when
+the app starts. Defaults to <code>FALSE</code>.</li>
 </ul>
 </div>
 <div class="section level3">
