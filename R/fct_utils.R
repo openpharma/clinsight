@@ -809,7 +809,7 @@ custom_config_path <- function(
 #' config value is not set.
 #'
 #' @param form_type Character, either `"common_forms"` or `"study_forms"`.
-#' @param ... Other arguments passed to [get_golem_config()].
+#' @param ... Other arguments passed to `get_golem_config()`.
 #'
 #' @return A logical of length one.
 #' @noRd
