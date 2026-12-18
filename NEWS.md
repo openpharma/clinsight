@@ -4,6 +4,10 @@
 
 - Figures in study forms are taller. A single figure is now 425 pixels high. With more items, the height is 200 pixels plus 150 pixels for each row of two figures (#273).
 
+## Bug fixes
+
+- Missing values in tables are now shown as missing when laboratory limits are shown, instead of as `NA (lower-upper)`.
+
 # clinsight 0.4.0
 
 ## Changed
