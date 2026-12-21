@@ -43,6 +43,13 @@
       "marking": 0,
       "total": 478
     },
-    "main_sidebar_1-review_forms_1-save_review_error": ""
+    "main_sidebar_1-review_forms_1-save_review_error": {
+      "message": "Requires review",
+      "call": "NULL",
+      "type": [
+        "shiny.silent.error",
+        "validation"
+      ]
+    }
   }
 }
